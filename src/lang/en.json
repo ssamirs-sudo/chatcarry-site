@@ -74,5 +74,7 @@
 "m10T": "Light and dark",
 "m10": "ChatCarry follows your computer, or stays the way you like it.",
 "m11T": "Shortcuts",
-"m11": "Alt+Shift+S saves the open chat. Alt+Shift+L opens your library."
+"m11": "Alt+Shift+S saves the open chat. Alt+Shift+L opens your library.",
+"m12T": "16 languages",
+"m12": "Choose yours in the menu, or let ChatCarry follow Chrome."
 }

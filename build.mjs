@@ -4,7 +4,7 @@ const read = (p) => fs.readFileSync(new URL(p, import.meta.url), 'utf8');
 const { siteUrl, storeUrl } = JSON.parse(read('site.config.json'));
 const preview = process.argv.includes('--preview'); // Links name index.html, for hosts that don't open folders.
 const out = process.argv.find((a) => a.startsWith('--out='))?.slice(6) || new URL('.', import.meta.url).pathname;
-const LANGS = [['de', 'Deutsch'], ['en', 'English'], ['es', 'Español'], ['fr', 'Français'], ['it', 'Italiano'], ['ja', '日本語'], ['ko', '한국어'], ['nl', 'Nederlands'], ['pl', 'Polski'], ['pt', 'Português', 'pt-BR'], ['ru', 'Русский'], ['tr', 'Türkçe'], ['uk', 'Українська'], ['zh', '中文', 'zh-CN'], ['hi', 'हिन्दी']];
+const LANGS = [['de', 'Deutsch'], ['en', 'English'], ['es', 'Español'], ['fr', 'Français'], ['it', 'Italiano'], ['ja', '日本語'], ['ko', '한국어'], ['nl', 'Nederlands'], ['pl', 'Polski'], ['pt', 'Português', 'pt-BR'], ['ru', 'Русский'], ['tr', 'Türkçe'], ['uk', 'Українська'], ['zh', '中文', 'zh-CN'], ['hi', 'हिन्दी'], ['id', 'Bahasa Indonesia']];
 const AIS = [['ChatGPT', '#12a37f'], ['Gemini', '#6f7ff7'], ['DeepSeek', '#3f62f5'], ['Grok', '#77777d'], ['Qwen', '#9a57ea']];
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const css = read('src/site.css'); const js = read('src/site.js');
@@ -92,7 +92,7 @@ ${feat('lon', 'long', 1800, 1006, true)}
 ${feat('mem', 'memory', 1759, 878)}
 </div></section>
 <section class="band alt" id="more"><div class="in"><h2>${t.moreH}</h2><div class="tiles">${TILES.map(([k, art, cls]) => `<div class="tile ${cls}"><div class="art" aria-hidden="true">${art}</div><h3>${t[`${k}T`]}</h3><p>${t[k]}</p></div>`).join('')}</div>
-<dl class="more">${['m7', 'm8', 'm9', 'm10', 'm11'].map((k) => `<div><dt>${t[`${k}T`]}</dt><dd>${t[k]}</dd></div>`).join('')}</dl></div></section>
+<dl class="more">${['m7', 'm8', 'm9', 'm12', 'm10', 'm11'].map((k) => `<div><dt>${t[`${k}T`]}</dt><dd>${t[k]}</dd></div>`).join('')}</dl></div></section>
 <section class="band pri" id="privacy"><div class="in"><div><h2>${t.priH}</h2><p>${t.pri}</p><a href="${up}privacy.html">${t.priL}</a></div><ul>${['p1', 'p2', 'p3'].map((k) => `<li>${I.ok}${t[k]}</li>`).join('')}</ul></div></section>
 <section class="band faq"><div class="in"><h2>${t.faqH}</h2><div>${[1, 2, 3, 4].map((n) => `<details${n === 1 ? ' open' : ''}><summary>${t[`q${n}`]}${I.down}</summary><p>${t[`a${n}`]}</p></details>`).join('')}</div></div></section>
 <section class="band end"><div class="in"><img src="${up}images/logo.svg" alt=""><h2>${t.endH}</h2><div class="cta">${cta}</div></div></section>
