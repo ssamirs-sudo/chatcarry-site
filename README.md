@@ -13,10 +13,11 @@ Live at https://ssamirs-sudo.github.io/chatcarry-site/
 - `src/lang`: the words, one file per language. `en.json` is the original.
 - `src/privacy.html`: the privacy policy. Keep it the same as `store/privacy.html` in the extension.
 - `src/site.css` and `src/site.js`: the design, the language menu and the demo.
-- `site.config.json`: the site's address and the Chrome Web Store link.
+- `images`: the pictures, most in a light and a dark version. A new size also goes in `SIZE` in `build.mjs`.
+- `site.config.json`: the site's address, the Chrome Web Store link, the version shown in About and the developer.
 
-## When the extension is live in the store
+## When a new version of the extension is published
 
-Put its address in `storeUrl` in `site.config.json` and build again. Every page then shows an **Add to Chrome** button in place of "Coming soon".
+Change `version` in `site.config.json`, add new features to `build.mjs` and `src/lang`, and build again. If `storeUrl` is empty, every page shows "Coming soon" in place of the button.
 
 © 2026 Saurabh Samir. All rights reserved.

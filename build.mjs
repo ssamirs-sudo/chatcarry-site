@@ -1,7 +1,7 @@
 // Writes the pages at the root of this repository from src/. Run: node build.mjs
 import fs from 'node:fs';
 const read = (p) => fs.readFileSync(new URL(p, import.meta.url), 'utf8');
-const { siteUrl, storeUrl } = JSON.parse(read('site.config.json'));
+const { siteUrl, storeUrl, version, developer, github } = JSON.parse(read('site.config.json'));
 const preview = process.argv.includes('--preview'); // Links name index.html, for hosts that don't open folders.
 const out = process.argv.find((a) => a.startsWith('--out='))?.slice(6) || new URL('.', import.meta.url).pathname;
 const LANGS = [['de', 'Deutsch'], ['en', 'English'], ['es', 'Español'], ['fr', 'Français'], ['it', 'Italiano'], ['ja', '日本語'], ['ko', '한국어'], ['nl', 'Nederlands'], ['pl', 'Polski'], ['pt', 'Português', 'pt-BR'], ['ru', 'Русский'], ['tr', 'Türkçe'], ['uk', 'Українська'], ['zh', '中文', 'zh-CN'], ['hi', 'हिन्दी'], ['id', 'Bahasa Indonesia']];
@@ -13,19 +13,12 @@ const ico = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const I = {
   down: ico('<path d="m5 9 7 7 7-7"/>'), theme: ico('<circle cx="12" cy="12" r="8.5"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17Z" fill="currentColor"/>'),
   save: ico('<path d="M12 4v10m-4-4 4 4 4-4M4 15v3.500A1.500 1.500 0 0 0 5.500 20h13a1.500 1.500 0 0 0 1.500-1.500V15"/>'),
-  find: ico('<circle cx="10.500" cy="10.500" r="6.500"/><path d="m20 20-4.800-4.800"/>'), go: ico('<path d="M4 12h16m-6-6 6 6-6 6"/>'), ok: ico('<path d="m5 12.500 4.500 4.500L19 7.500"/>'),
+  find: ico('<circle cx="10.500" cy="10.500" r="6.500"/><path d="m20 20-4.800-4.800"/>'), go: ico('<path d="M4 12h16m-6-6 6 6-6 6"/>'), brief: ico('<path d="M7 3.500h7l4 4V20a.500.500 0 0 1-.500.500h-10.500A1 1 0 0 1 6 19.500v-15a1 1 0 0 1 1-1ZM9 12h6M9 16h6"/>'), card: ico('<rect x="3.500" y="5.500" width="17" height="13" rx="2"/><circle cx="9" cy="11" r="1.800"/><path d="M6 16c.600-2 5.400-2 6 0M15 10h3M15 14h3"/>'), auto: ico('<path d="M19.500 12a7.500 7.500 0 1 1-2.200-5.300L19.500 9M19.500 4.500V9H15M12 8v4.200l2.600 1.600"/>'), pin: ico('<path d="M9 3.500h6M10 3.500v6L7.500 13h9L14 9.500v-6M12 13v7.500"/>'),
+  ok: ico('<path d="m5 12.500 4.500 4.500L19 7.500"/>'),
 };
-// The pictures in the feature tiles. They hold no words to translate.
-const row = (c, w) => `<span class="row" style="--c:${c};--w:${w}%"><i class="dot"></i><b></b>${I.ok}</span>`;
-const DOCK = [I.save, I.go, ico('<path d="M7 3.500h7l4 4V20a.500.500 0 0 1-.500.500h-10.500A1 1 0 0 1 6 19.500v-15a1 1 0 0 1 1-1ZM9 12h6M9 16h6"/>'), ico('<rect x="3.500" y="5.500" width="17" height="13" rx="2"/><circle cx="9" cy="11" r="1.800"/><path d="M6 16c.600-2 5.400-2 6 0M15 10h3M15 14h3"/>'), I.find];
-const TILES = [
-  ['m5', `<span class="sw"></span>${row('#12a37f', 82)}${row('#d97757', 64)}${row('#6f7ff7', 74)}`, ''],
-  ['m4', `<span class="dock"><img src="data:image/svg+xml,${encodeURIComponent(read('images/logo.svg'))}" alt="">${DOCK.join('')}</span><span class="lines"><b></b><b></b><b></b><b></b></span>`, 'blue'],
-  ['m1', ['PDF', 'MD', 'TXT', 'JSON'].map((f) => `<span class="file">${f}</span>`).join(''), 'files'],
-  ['m6', '<span class="cut"><b></b></span><span class="cut"><b></b></span><span class="cut"><b></b></span>', 'much'],
-  ['m2', '<code><i>~/.claude/projects</i><br>bakery-site.jsonl<br>rename-photos.jsonl<br>menu-api.jsonl</code>', 'term'],
-  ['m3', '<code># Bakery launch<br>- [x] First four weeks<br>- [ ] Opening menu<br>- [ ] Flour delivery day</code>', 'md'],
-];
+// Width and height of each picture. theme.webp shows light and dark together, the others have one of each.
+const SIZE = {library: [1800, 1064], limit: [1760, 1230], long: [1800, 1006], memory: [1759, 878], save: [688, 728], auto: [688, 360], many: [688, 284], pics: [1500, 1020], import: [1000, 768], find: [1500, 1020], filters: [1000, 145], tags: [1000, 902], rename: [1000, 432], original: [1000, 170], continue: [1000, 948], much: [952, 150], summarize: [1000, 900], brief: [1000, 948], cards: [1000, 920], quote: [1000, 831], export: [440, 522], copy: [440, 144], backup: [470, 156], bar: [1240, 840], lang: [1000, 733], short: [960, 134], check: [1000, 996], tour: [1000, 970], theme: [1000, 591]};
+const TASK = '<code># Task: Launch plan for a small bakery\n\n## First request\nHelp me plan the first four weeks.\n\n## Newest question\nHere is what I have spent so far.\n\n## Newest answer\nYou have used about 60% of the budget.</code>';
 const dir = (c) => (c === 'en' ? '' : `${c}/`);
 const link = (from, to) => { const p = (from === 'en' ? '' : '../') + dir(to); return preview ? `${p}index.html` : p || './'; };
 
@@ -63,15 +56,22 @@ function page([code, , tag = code]) {
   const alts = LANGS.map(([c, , g = c]) => `<link rel="alternate" hreflang="${g}" href="${siteUrl}${dir(c)}">\n`).join('') + `<link rel="alternate" hreflang="x-default" href="${siteUrl}">\n`;
   // The first visit to the English page goes to the visitor's own language. A choice in the menu wins from then on.
   const boot = code === 'en' && !preview ? `;try{let l=localStorage.getItem('lang')||navigator.language;l=l.slice(0,2);if(${JSON.stringify(LANGS.map(([c]) => c).filter((c) => c !== 'en'))}.includes(l))location.replace(l+'/'+location.hash)}catch{}` : '';
-  const cta = storeUrl ? `<a class="btn" href="${esc(storeUrl)}">${t.add}</a>` : `<span class="soon">${t.soon}</span>`;
-  const shot = (n, w, h) => `<div class="shot">${[['lt', 'light'], ['dk', 'dark']].map(([c, m]) => `<img class="${c}" src="${up}images/${n}-${m}.webp" width="${w}" height="${h}" loading="lazy" alt="${t[`${n.slice(0, 3)}H`]}">`).join('')}</div>`;
-  const feat = (k, n, w, h, flip) => `<div class="feat${flip ? ' flip' : ''}"><div><h2>${t[`${k}H`]}</h2><p>${t[k]}</p></div>${shot(n, w, h)}</div>`;
+  const cta = storeUrl ? `<a class="btn" href="${esc(storeUrl)}">${t.addF}</a>` : `<span class="soon">${t.soon}</span>`;
+  const img = (n, alt) => { const [w, h] = SIZE[n]; const one = (c, f) => `<img${c ? ` class="${c}"` : ''} src="${up}images/${f}.webp" width="${w}" height="${h}" loading="lazy" alt="${alt}">`; return n === 'theme' ? one('', n) : one('lt', `${n}-light`) + one('dk', `${n}-dark`); };
+  const shot = (n, alt) => `<div class="shot">${img(n, alt)}</div>`;
+  const feat = (k, n, flip, extra = '') => `<div class="feat${flip ? ' flip' : ''}"><div><h2>${t[`${k}H`]}</h2><p>${t[k]}</p>${extra}</div>${shot(n, t[`${k}H`])}</div>`;
+  // A tile: picture, title, text. "wide" takes two columns, "full" fills its field to the edges.
+  const tile = (pic, title, text, cls = '') => `<article class="tile ${cls}"><div class="art">${pic === 'task' ? TASK : img(pic, t[title])}</div><h3>${t[title]}</h3><p>${t[text]}</p></article>`;
+  const tiles = (...list) => `<div class="tiles">${list.map((x) => tile(...x)).join('')}</div>`;
+  const by = (x) => x.replace('{name}', `<b>${developer}</b>`);
+  const issues = 'https://github.com/ssamirs-sudo/chatcarry-site/issues';
   return `${head({ lang: tag, title: own.title, desc: own.desc, path: dir(code), up, alts, boot })}<a class="skip" href="#main">${t.skip}</a>
 <header><div class="in">
 <a class="brand" href="${link(code, code)}"><img src="${up}images/logo.svg" alt="">ChatCarry</a>
-<nav><a href="#how">${t.how}</a><a href="#features">${t.features}</a><a href="#privacy">${t.privacy}</a></nav>
+<nav><a href="#features">${t.features}</a><a href="#start">${t.startT}</a><a href="#about">${t.about}</a><a href="#questions">${t.quest}</a></nav>
 <div class="lang"><select id="lang" aria-label="${t.lang}">${LANGS.map(([c, n, g = c]) => `<option value="${link(code, c)}" lang="${g}"${c === code ? ' selected' : ''}>${n}</option>`).join('')}</select>${I.down}</div>
 <button class="tog" id="theme" aria-label="${t.theme}" title="${t.theme}">${I.theme}</button>
+${storeUrl ? `<a class="btn top" href="${esc(storeUrl)}">${t.add}</a>` : ''}
 </div></header>
 <main id="main">
 <section class="hero"><div class="in">
@@ -84,20 +84,32 @@ function page([code, , tag = code]) {
 <div class="win" id="to" style="--c:${AIS[1][1]}"><div class="bar"><span class="dot"></span><span id="toName">Gemini</span></div><div class="body"><div class="box"><div class="quote"><b>${t.dFrom.replace('{ai}', 'Claude')}</b><span>${t.dQ1}</span><span>${t.dA1}</span></div><p class="ask">${t.dQ2}</p><div class="go"><span>${t.dYou}</span><i>${t.dSend}</i></div></div></div></div>
 </div></div>
 </div></section>
-<section class="band" id="how"><div class="in"><h2>${t.howH}</h2><ol class="steps">${[['s1', I.save], ['s2', I.find], ['s3', I.go]].map(([k, i]) => `<li>${i}<h3>${t[`${k}T`]}</h3><p>${t[k]}</p></li>`).join('')}</ol></div></section>
-<section class="band alt" id="features"><div class="in wide"><h2>${t.libH}</h2><p>${t.lib}</p>${shot('library', 1800, 1064)}</div></section>
-<section class="band"><div class="in">
-${feat('lim', 'limit', 1760, 1230)}
-${feat('lon', 'long', 1800, 1006, true)}
-${feat('mem', 'memory', 1759, 878)}
-</div></section>
-<section class="band alt" id="more"><div class="in"><h2>${t.moreH}</h2><div class="tiles">${TILES.map(([k, art, cls]) => `<div class="tile ${cls}"><div class="art" aria-hidden="true">${art}</div><h3>${t[`${k}T`]}</h3><p>${t[k]}</p></div>`).join('')}</div>
-<dl class="more">${['m7', 'm8', 'm9', 'm12', 'm10', 'm11'].map((k) => `<div><dt>${t[`${k}T`]}</dt><dd>${t[k]}</dd></div>`).join('')}</dl></div></section>
+<section class="band" id="features"><div class="in"><div class="wide"><h2>${t.s1T}</h2><p>${t.s1}</p></div>
+${tiles(['pics', 'lookT', 'look', 'wide full'], ['save', 'xSave', 'saveD'], ['auto', 'xAuto', 'autoD'], ['many', 'm7T', 'm7'], ['import', 'xImp', 'm2'])}</div></section>
+<section class="band alt" id="find"><div class="in"><div class="wide"><h2>${t.libH}</h2><p>${t.lib}</p>${shot('library', t.libH)}</div>
+${tiles(['find', 'xFind', 'findD', 'wide full'], ['filters', 'xFilt', 'filtD', 'zoom'], ['tags', 'tagT', 'tag', 'full'], ['rename', 'xRen', 'renD'], ['original', 'xOrig', 'origD', 'zoom less'])}</div></section>
+<section class="band" id="continue"><div class="in">
+${feat('lim', 'limit')}
+${feat('lon', 'long', true, `<p>${t.warn}</p>`)}
+${tiles(['continue', 'xCont', 'contD', 'wide'], ['much', 'm6T', 'm6'], ['summarize', 'xSum', 'xSumD'], ['brief', 'xStop', 'xStopD'], ['task', 'xFile', 'xFileD', 'md'])}</div></section>
+<section class="band alt" id="memory"><div class="in">
+${feat('mem', 'memory')}
+<div class="pair">${tiles(['cards', 'm8T', 'm8', 'full'], ['quote', 'xSel', 'selD', 'full'])}</div></div></section>
+<section class="band" id="bar"><div class="in"><div class="feat flip"><div><h2>${t.xBar}</h2><p>${t.xBarD}</p><ul class="keys">${[[I.save, 'xThis'], [I.go, 'xCont'], [I.brief, 'xSum'], [I.card, 'xMem'], [I.find, 'xSrch'], [I.auto, 'xAuto'], [I.pin, 'xOpen']].map(([i, k]) => `<li>${i}${t[k]}</li>`).join('')}</ul><p class="small">${t.barD}</p></div>${shot('bar', t.xBar)}</div></div></section>
+<section class="band alt" id="export"><div class="in"><h2>${t.m1T}</h2>
+${tiles(['export', 'm1T', 'm1'], ['copy', 'xCopy', 'copyD'], ['backup', 'xBack', 'm9'])}</div></section>
+<section class="band" id="settings"><div class="in"><h2>${t.setT}</h2>
+${tiles(['tour', 'xTour', 'tourD', 'wide'], ['lang', 'm12T', 'm12', 'full'], ['theme', 'm10T', 'm10', 'full'], ['short', 'm11T', 'm11'], ['check', 'xChk', 'chkD'])}</div></section>
+<section class="band alt" id="start"><div class="in"><h2>${t.startT}</h2><ol class="steps">${[1, 2, 3, 4].map((n) => `<li>${n === 1 && storeUrl ? `<a href="${esc(storeUrl)}">${t.st1}</a>` : t[`st${n}`]}</li>`).join('')}</ol></div></section>
 <section class="band pri" id="privacy"><div class="in"><div><h2>${t.priH}</h2><p>${t.pri}</p><a href="${up}privacy.html">${t.priL}</a></div><ul>${['p1', 'p2', 'p3'].map((k) => `<li>${I.ok}${t[k]}</li>`).join('')}</ul></div></section>
-<section class="band faq"><div class="in"><h2>${t.faqH}</h2><div>${[1, 2, 3, 4].map((n) => `<details${n === 1 ? ' open' : ''}><summary>${t[`q${n}`]}${I.down}</summary><p>${t[`a${n}`]}</p></details>`).join('')}</div></div></section>
+<section class="band" id="about"><div class="in"><div class="wide"><h2>${t.aT}</h2><p>${t.a}</p></div>
+<div class="about"><div class="who"><img src="${up}images/logo.svg" alt=""><h3>${t.devT}</h3><p>${by(t.dev)}</p><p><a href="${esc(github)}">${t.devL.replace('{name}', developer)}</a></p><p class="ver">ChatCarry · ${t.ver} ${version}<br>© 2026 ${developer}</p></div>
+<div><h3>${t.builtT}</h3><ul>${['b1', 'b2', 'b3', 'b4'].map((k) => `<li>${I.ok}<span>${t[k]}</span></li>`).join('')}</ul></div>
+<div><h3>${t.helpT}</h3><p>${t.help}</p><p><a href="${issues}">${t.helpL}</a></p><p>${t.helpN}</p></div></div></div></section>
+<section class="band alt faq" id="questions"><div class="in"><h2>${t.faqH}</h2><div>${[5, 1, 2, 6, 3, 7, 4].map((n) => `<details${n === 5 ? ' open' : ''}><summary>${t[`q${n}`]}${I.down}</summary><p>${t[`a${n}`]}</p></details>`).join('')}</div></div></section>
 <section class="band end"><div class="in"><img src="${up}images/logo.svg" alt=""><h2>${t.endH}</h2><div class="cta">${cta}</div></div></section>
 </main>
-<footer><div class="in"><nav><a href="${up}privacy.html">${t.priL}</a>${storeUrl ? `<a href="${esc(storeUrl)}">Chrome Web Store</a>` : ''}</nav><p>${t.foot}</p></div></footer>
+<footer><div class="in"><nav><a href="#about">${t.about}</a>${storeUrl ? `<a href="${esc(storeUrl)}">Chrome Web Store</a>` : ''}<a href="${up}privacy.html">${t.priL}</a><a href="${issues}">${t.sup}</a></nav><p>© 2026 ${developer}. ${t.foot} ${t.imgs}</p></div></footer>
 <script>
 ${js}</script>
 </body>
@@ -110,7 +122,7 @@ for (const l of LANGS) put(`${dir(l[0])}index.html`, page(l));
 put('privacy.html', `${head({ lang: 'en', title: 'ChatCarry privacy policy', desc: 'What ChatCarry handles, where it is kept and when it is shared.', path: 'privacy.html', up: '' })}<header class="plain"><div class="in"><a class="brand" href="${link('en', 'en')}"><img src="images/logo.svg" alt="">ChatCarry</a><button class="tog" id="theme" aria-label="${en.theme}" title="${en.theme}">${I.theme}</button></div></header>
 <main class="in doc">
 ${read('src/privacy.html')}</main>
-<footer><div class="in"><p>${esc(en.foot)}</p></div></footer>
+<footer><div class="in"><p>© 2026 ${developer}. ${esc(en.foot)}</p></div></footer>
 <script>
 ${js}</script>
 </body>

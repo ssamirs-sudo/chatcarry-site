@@ -1,4 +1,7 @@
 {
   "siteUrl": "https://ssamirs-sudo.github.io/chatcarry-site/",
-  "storeUrl": ""
+  "storeUrl": "https://chromewebstore.google.com/detail/bbdliedmjimfllmflbkabegdhkcoilpb",
+  "version": "0.8.1",
+  "developer": "Saurabh Samir",
+  "github": "https://github.com/ssamirs-sudo"
 }
