@@ -47,7 +47,7 @@
  "q4": "如果移除扩展程序会怎样？",
  "a4": "已保存的对话会一并删除。请先导出或备份您的资料库。",
  "endH": "带上您的对话",
- "foot": "ChatCarry 是独立产品，与 OpenAI、Anthropic、Google、DeepSeek、xAI 或 Alibaba 没有关联，也未获得其认可。产品名称是其所有者的商标。",
+ "foot": "ChatCarry 是独立产品，与 OpenAI、Anthropic、Google、DeepSeek、xAI、Perplexity 或 Alibaba 没有关联，也未获得其认可。产品名称是其所有者的商标。",
  "m6T": "带多少，由您决定",
  "m6": "可以带上精简版、最近部分或大部分对话。",
  "m7T": "批量保存",
@@ -196,5 +196,9 @@
  "hls": "目录会把它们汇集在一起，可以一次全部复制。",
  "mathT": "数学公式",
  "math": "与原文显示一致，在 PDF 和网页中也一样。复制时得到 LaTeX 代码。",
- "xOut": "对话目录"
+ "xOut": "对话目录",
+ "newT": "Perplexity 和 Google AI Studio",
+ "new": "也能保存那里的对话，并在那里继续任何对话。",
+ "intT": "ChatGPT 的互动内容",
+ "int": "一元二次方程求根公式卡片在资料库中仍可使用。其他互动内容会以图片形式保留。"
 }

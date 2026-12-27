@@ -47,7 +47,7 @@
  "q4": "Que se passe-t-il si je supprime l’extension ?",
  "a4": "Vos chats enregistrés sont supprimés avec elle. Exportez ou sauvegardez d’abord votre bibliothèque.",
  "endH": "Emportez vos chats avec vous",
- "foot": "ChatCarry est un produit indépendant. Il n’est ni affilié à OpenAI, Anthropic, Google, DeepSeek, xAI ou Alibaba, ni approuvé par eux. Les noms de produits sont des marques de leurs propriétaires.",
+ "foot": "ChatCarry est un produit indépendant. Il n’est ni affilié à OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity ou Alibaba, ni approuvé par eux. Les noms de produits sont des marques de leurs propriétaires.",
  "m6T": "Vous choisissez ce que vous emportez",
  "m6": "Prenez une version courte, la partie récente ou presque tout le chat.",
  "m7T": "Plusieurs chats à la fois",
@@ -196,5 +196,9 @@
  "hls": "Le plan les rassemble. Copiez-les tous en une fois.",
  "mathT": "Formules mathématiques",
  "math": "Elles ressemblent à l’original, y compris dans le PDF et la page web. La copie donne le code LaTeX.",
- "xOut": "Plan du chat"
+ "xOut": "Plan du chat",
+ "newT": "Perplexity et Google AI Studio",
+ "new": "Enregistrez aussi vos chats de ces sites, et continuez-y n’importe quel chat.",
+ "intT": "Éléments interactifs de ChatGPT",
+ "int": "La carte de la formule quadratique fonctionne encore dans votre bibliothèque. Les autres éléments interactifs sont conservés en image."
 }

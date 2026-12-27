@@ -47,7 +47,7 @@
  "q4": "O que acontece se eu remover a extensão?",
  "a4": "Seus chats salvos são apagados com ela. Antes disso, exporte sua biblioteca ou faça um backup.",
  "endH": "Leve seus chats com você",
- "foot": "O ChatCarry é um produto independente. Não é afiliado à OpenAI, Anthropic, Google, DeepSeek, xAI ou Alibaba, nem endossado por elas. Os nomes de produtos são marcas de seus proprietários.",
+ "foot": "O ChatCarry é um produto independente. Não é afiliado à OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity ou Alibaba, nem endossado por elas. Os nomes de produtos são marcas de seus proprietários.",
  "m6T": "Você escolhe quanto levar",
  "m6": "Leve uma versão curta, a parte recente ou quase todo o chat.",
  "m7T": "Vários chats de uma vez",
@@ -196,5 +196,9 @@
  "hls": "O índice reúne todos eles. Copie tudo de uma vez.",
  "mathT": "Fórmulas matemáticas",
  "math": "Elas aparecem como no original, também no PDF e na página da web. Ao copiar, você recebe o código LaTeX.",
- "xOut": "Índice do chat"
+ "xOut": "Índice do chat",
+ "newT": "Perplexity e Google AI Studio",
+ "new": "Salve também os chats de lá e continue neles qualquer chat.",
+ "intT": "Partes interativas do ChatGPT",
+ "int": "O cartão da fórmula quadrática continua funcionando na sua biblioteca. As outras partes interativas ficam como imagem."
 }

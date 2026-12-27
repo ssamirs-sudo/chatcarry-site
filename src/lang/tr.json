@@ -47,7 +47,7 @@
  "q4": "Uzantıyı kaldırırsam ne olur?",
  "a4": "Kayıtlı sohbetlerin de silinir. Önce kitaplığını dışa aktar ya da yedekle.",
  "endH": "Sohbetlerini yanında götür",
- "foot": "ChatCarry bağımsız bir üründür. OpenAI, Anthropic, Google, DeepSeek, xAI veya Alibaba ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. Ürün adları sahiplerinin ticari markalarıdır.",
+ "foot": "ChatCarry bağımsız bir üründür. OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity veya Alibaba ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. Ürün adları sahiplerinin ticari markalarıdır.",
  "m6T": "Ne kadarını götüreceğini sen seç",
  "m6": "Kısa bir sürümü, son bölümü ya da sohbetin çoğunu al.",
  "m7T": "Birçok sohbet aynı anda",
@@ -196,5 +196,9 @@
  "hls": "Hepsi bir arada görünür. Tümünü tek seferde kopyala.",
  "mathT": "Matematik formülleri",
  "math": "PDF’de ve web sayfasında da özgün hâlleri gibi görünürler. Kopyaladığında LaTeX kodunu alırsın.",
- "xOut": "Sohbet içeriği"
+ "xOut": "Sohbet içeriği",
+ "newT": "Perplexity ve Google AI Studio",
+ "new": "Oradaki sohbetlerini de kaydet ve her sohbeti orada sürdür.",
+ "intT": "ChatGPT’nin etkileşimli bölümleri",
+ "int": "İkinci derece denklem formülü kartı kitaplığında da çalışır. Diğer etkileşimli bölümler resim olarak saklanır."
 }

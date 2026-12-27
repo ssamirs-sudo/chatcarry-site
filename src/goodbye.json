@@ -30,7 +30,8 @@
   "l4": "It isn’t perfect yet. If something bothered you, please tell me, so I know what to fix next. I’d be happy to see you again.",
   "facts": "What you can count on",
   "yet": "What it can’t do yet",
-  "yetD": "ChatCarry works only in Chrome on a computer. Of attached files other than pictures and videos, it saves only the name."
+  "yetD": "ChatCarry works only in Chrome on a computer. Of attached files other than pictures and videos, it saves only the name.",
+  "aisH": "Works with eight AIs"
  },
  "de": {
   "title": "ChatCarry wurde entfernt",
@@ -63,7 +64,8 @@
   "l4": "Perfekt ist es noch nicht. Wenn dich etwas gestört hat, sag es mir bitte, damit ich weiß, was ich als Nächstes verbessern soll. Ich würde mich freuen, dich wiederzusehen.",
   "facts": "Worauf du dich verlassen kannst",
   "yet": "Was es noch nicht kann",
-  "yetD": "ChatCarry läuft nur in Chrome auf einem Computer. Von angehängten Dateien außer Bildern und Videos speichert es nur den Namen."
+  "yetD": "ChatCarry läuft nur in Chrome auf einem Computer. Von angehängten Dateien außer Bildern und Videos speichert es nur den Namen.",
+  "aisH": "Funktioniert mit acht KIs"
  },
  "es": {
   "title": "ChatCarry se ha eliminado",
@@ -96,7 +98,8 @@
   "l4": "Todavía no es perfecto. Si algo te molestó, cuéntamelo, para que sepa qué mejorar ahora. Me alegrará verte de nuevo.",
   "facts": "Con qué puedes contar",
   "yet": "Lo que aún no puede hacer",
-  "yetD": "ChatCarry solo funciona en Chrome y en un ordenador. De los archivos adjuntos que no son imágenes ni vídeos, solo guarda el nombre."
+  "yetD": "ChatCarry solo funciona en Chrome y en un ordenador. De los archivos adjuntos que no son imágenes ni vídeos, solo guarda el nombre.",
+  "aisH": "Funciona con ocho IA"
  },
  "fr": {
   "title": "ChatCarry a été supprimé",
@@ -129,7 +132,8 @@
   "l4": "Il n’est pas encore parfait. Si quelque chose vous a gêné, dites-le-moi, pour que je sache quoi améliorer ensuite. Ce serait un plaisir de vous revoir.",
   "facts": "Ce sur quoi vous pouvez compter",
   "yet": "Ce qu’il ne sait pas encore faire",
-  "yetD": "ChatCarry ne fonctionne que dans Chrome, sur ordinateur. Pour les fichiers joints autres que les images et les vidéos, il n’enregistre que le nom."
+  "yetD": "ChatCarry ne fonctionne que dans Chrome, sur ordinateur. Pour les fichiers joints autres que les images et les vidéos, il n’enregistre que le nom.",
+  "aisH": "Fonctionne avec huit IA"
  },
  "it": {
   "title": "ChatCarry è stato rimosso",
@@ -162,7 +166,8 @@
   "l4": "Non è ancora perfetto. Se qualcosa ti ha dato fastidio, dimmelo, così so che cosa migliorare. Mi farebbe piacere rivederti.",
   "facts": "Su cosa puoi contare",
   "yet": "Che cosa non sa ancora fare",
-  "yetD": "ChatCarry funziona solo in Chrome su un computer. Dei file allegati diversi da immagini e video salva solo il nome."
+  "yetD": "ChatCarry funziona solo in Chrome su un computer. Dei file allegati diversi da immagini e video salva solo il nome.",
+  "aisH": "Funziona con otto IA"
  },
  "ja": {
   "title": "ChatCarryを削除しました",
@@ -195,7 +200,8 @@
   "l4": "まだ完璧ではありません。気になったことがあれば、ぜひ教えてください。次に直すべきことがわかります。またお会いできたらうれしいです。",
   "facts": "ChatCarryのお約束",
   "yet": "まだできないこと",
-  "yetD": "ChatCarryが動くのは、パソコンのChromeだけです。画像と動画以外の添付ファイルは、名前だけが保存されます。"
+  "yetD": "ChatCarryが動くのは、パソコンのChromeだけです。画像と動画以外の添付ファイルは、名前だけが保存されます。",
+  "aisH": "8つのAIに対応"
  },
  "ko": {
   "title": "ChatCarry가 삭제되었습니다",
@@ -228,7 +234,8 @@
   "l4": "아직 완벽하지는 않습니다. 불편한 점이 있었다면 알려 주세요. 다음에 무엇을 고쳐야 할지 알 수 있습니다. 다시 만나면 기쁘겠습니다.",
   "facts": "믿고 쓸 수 있는 점",
   "yet": "아직 할 수 없는 것",
-  "yetD": "ChatCarry는 컴퓨터의 Chrome에서만 작동합니다. 사진과 동영상이 아닌 첨부 파일은 이름만 저장됩니다."
+  "yetD": "ChatCarry는 컴퓨터의 Chrome에서만 작동합니다. 사진과 동영상이 아닌 첨부 파일은 이름만 저장됩니다.",
+  "aisH": "여덟 가지 AI 지원"
  },
  "nl": {
   "title": "ChatCarry is verwijderd",
@@ -261,7 +268,8 @@
   "l4": "Het is nog niet perfect. Als iets je stoorde, vertel het me dan, zodat ik weet wat ik nu moet verbeteren. Ik zou het fijn vinden om je terug te zien.",
   "facts": "Waar je op kunt rekenen",
   "yet": "Wat het nog niet kan",
-  "yetD": "ChatCarry werkt alleen in Chrome op een computer. Van bijlagen die geen afbeelding of video zijn, bewaart het alleen de naam."
+  "yetD": "ChatCarry werkt alleen in Chrome op een computer. Van bijlagen die geen afbeelding of video zijn, bewaart het alleen de naam.",
+  "aisH": "Werkt met acht AI’s"
  },
  "pl": {
   "title": "Usunięto ChatCarry",
@@ -294,7 +302,8 @@
   "l4": "Nie jest jeszcze doskonały. Jeśli coś Ci przeszkadzało, napisz mi o tym, a będę wiedzieć, co poprawić w następnej kolejności. Miło będzie zobaczyć Cię znowu.",
   "facts": "Na co możesz liczyć",
   "yet": "Czego jeszcze nie potrafi",
-  "yetD": "ChatCarry działa tylko w Chrome na komputerze. Z załączników innych niż obrazy i filmy zapisuje tylko nazwę."
+  "yetD": "ChatCarry działa tylko w Chrome na komputerze. Z załączników innych niż obrazy i filmy zapisuje tylko nazwę.",
+  "aisH": "Działa z ośmioma AI"
  },
  "pt": {
   "title": "O ChatCarry foi removido",
@@ -327,7 +336,8 @@
   "l4": "Ele ainda não é perfeito. Se algo incomodou você, me conte, para eu saber o que melhorar em seguida. Vou gostar de ver você de novo.",
   "facts": "Com o que você pode contar",
   "yet": "O que ele ainda não faz",
-  "yetD": "O ChatCarry só funciona no Chrome em um computador. Dos arquivos anexados que não são imagens nem vídeos, ele salva apenas o nome."
+  "yetD": "O ChatCarry só funciona no Chrome em um computador. Dos arquivos anexados que não são imagens nem vídeos, ele salva apenas o nome.",
+  "aisH": "Funciona com oito IAs"
  },
  "ru": {
   "title": "ChatCarry удалён",
@@ -360,7 +370,8 @@
   "l4": "Он пока не идеален. Если вам что-то мешало, расскажите мне, и я буду знать, что исправить дальше. Надеюсь увидеть вас снова.",
   "facts": "На что вы можете рассчитывать",
   "yet": "Чего он пока не умеет",
-  "yetD": "ChatCarry работает только в Chrome на компьютере. Из вложений, кроме изображений и видео, он сохраняет только имя файла."
+  "yetD": "ChatCarry работает только в Chrome на компьютере. Из вложений, кроме изображений и видео, он сохраняет только имя файла.",
+  "aisH": "Работает с восемью ИИ"
  },
  "tr": {
   "title": "ChatCarry kaldırıldı",
@@ -393,7 +404,8 @@
   "l4": "Henüz kusursuz değil. Seni rahatsız eden bir şey olduysa lütfen bana anlat ki sırada neyi düzelteceğimi bileyim. Seni yeniden görmek beni mutlu eder.",
   "facts": "Neye güvenebilirsin",
   "yet": "Henüz yapamadıkları",
-  "yetD": "ChatCarry yalnızca bilgisayarda, Chrome’da çalışır. Resim ve video dışındaki ekli dosyaların yalnızca adını kaydeder."
+  "yetD": "ChatCarry yalnızca bilgisayarda, Chrome’da çalışır. Resim ve video dışındaki ekli dosyaların yalnızca adını kaydeder.",
+  "aisH": "Sekiz yapay zekâyla çalışır"
  },
  "uk": {
   "title": "ChatCarry видалено",
@@ -426,7 +438,8 @@
   "l4": "Він поки що не ідеальний. Якщо вам щось заважало, розкажіть мені, і я знатиму, що виправити далі. Сподіваюся побачити вас знову.",
   "facts": "На що ви можете розраховувати",
   "yet": "Чого він поки що не вміє",
-  "yetD": "ChatCarry працює лише в Chrome на комп’ютері. З вкладень, окрім зображень і відео, він зберігає лише назву файлу."
+  "yetD": "ChatCarry працює лише в Chrome на комп’ютері. З вкладень, окрім зображень і відео, він зберігає лише назву файлу.",
+  "aisH": "Працює з вісьмома ШІ"
  },
  "zh": {
   "title": "ChatCarry 已移除",
@@ -459,7 +472,8 @@
   "l4": "它还不完美。如果有什么让您不满意，请告诉我，这样我就知道接下来该改进什么。期待与您再次相见。",
   "facts": "您可以放心的地方",
   "yet": "目前还做不到的",
-  "yetD": "ChatCarry 只能在电脑上的 Chrome 中使用。除图片和视频外，其他附件只保存文件名。"
+  "yetD": "ChatCarry 只能在电脑上的 Chrome 中使用。除图片和视频外，其他附件只保存文件名。",
+  "aisH": "支持八个 AI"
  },
  "hi": {
   "title": "ChatCarry हटा दिया गया है",
@@ -492,7 +506,8 @@
   "l4": "यह अभी परफ़ेक्ट नहीं है। अगर कोई बात आपको खटकी हो, तो मुझे ज़रूर बताएँ, ताकि मुझे पता चले कि आगे क्या ठीक करना है। आपसे फिर मिलकर खुशी होगी।",
   "facts": "आप किन बातों पर भरोसा कर सकते हैं",
   "yet": "यह अभी क्या नहीं कर सकता",
-  "yetD": "ChatCarry सिर्फ़ कंप्यूटर पर Chrome में चलता है। तस्वीरों और वीडियो के अलावा बाकी अटैच की गई फ़ाइलों का सिर्फ़ नाम सहेजा जाता है।"
+  "yetD": "ChatCarry सिर्फ़ कंप्यूटर पर Chrome में चलता है। तस्वीरों और वीडियो के अलावा बाकी अटैच की गई फ़ाइलों का सिर्फ़ नाम सहेजा जाता है।",
+  "aisH": "आठ AI के साथ काम करता है"
  },
  "id": {
   "title": "ChatCarry telah dihapus",
@@ -525,6 +540,7 @@
   "l4": "ChatCarry belum sempurna. Kalau ada yang mengganggu, beri tahu saya, supaya saya tahu apa yang perlu diperbaiki berikutnya. Saya akan senang bertemu Anda lagi.",
   "facts": "Yang bisa Anda andalkan",
   "yet": "Yang belum bisa dilakukan",
-  "yetD": "ChatCarry hanya berfungsi di Chrome pada komputer. Untuk file terlampir selain gambar dan video, hanya namanya yang disimpan."
+  "yetD": "ChatCarry hanya berfungsi di Chrome pada komputer. Untuk file terlampir selain gambar dan video, hanya namanya yang disimpan.",
+  "aisH": "Mendukung delapan AI"
  }
 }

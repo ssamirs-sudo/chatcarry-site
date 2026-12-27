@@ -47,7 +47,7 @@
  "q4": "Apa yang terjadi jika saya menghapus ekstensi?",
  "a4": "Chat yang tersimpan ikut terhapus. Ekspor atau cadangkan perpustakaan Anda terlebih dahulu.",
  "endH": "Bawa chat Anda ke mana saja",
- "foot": "ChatCarry adalah produk independen. ChatCarry tidak berafiliasi dengan atau didukung oleh OpenAI, Anthropic, Google, DeepSeek, xAI, atau Alibaba. Nama produk adalah merek dagang pemiliknya.",
+ "foot": "ChatCarry adalah produk independen. ChatCarry tidak berafiliasi dengan atau didukung oleh OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity, atau Alibaba. Nama produk adalah merek dagang pemiliknya.",
  "m6T": "Anda memilih seberapa banyak yang dibawa",
  "m6": "Bawa versi singkat, bagian terbaru, atau sebagian besar chat.",
  "m7T": "Banyak chat sekaligus",
@@ -196,5 +196,9 @@
  "hls": "Daftar isi mengumpulkannya. Salin semuanya sekaligus.",
  "mathT": "Rumus matematika",
  "math": "Tampil seperti aslinya, juga di PDF dan halaman web. Saat disalin, Anda mendapat kode LaTeX.",
- "xOut": "Daftar isi chat"
+ "xOut": "Daftar isi chat",
+ "newT": "Perplexity dan Google AI Studio",
+ "new": "Simpan juga chat Anda dari sana, dan lanjutkan chat apa pun di sana.",
+ "intT": "Bagian interaktif dari ChatGPT",
+ "int": "Kartu rumus kuadrat tetap berfungsi di perpustakaan Anda. Bagian interaktif lain disimpan sebagai gambar."
 }

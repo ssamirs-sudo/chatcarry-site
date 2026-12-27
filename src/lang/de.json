@@ -47,7 +47,7 @@
  "q4": "Was passiert, wenn ich die Erweiterung entferne?",
  "a4": "Deine gespeicherten Chats werden mit ihr gelöscht. Exportiere oder sichere vorher deine Bibliothek.",
  "endH": "Nimm deine Chats mit",
- "foot": "ChatCarry ist ein unabhängiges Produkt. Es ist nicht mit OpenAI, Anthropic, Google, DeepSeek, xAI oder Alibaba verbunden und wird nicht von ihnen unterstützt. Produktnamen sind Marken ihrer Inhaber.",
+ "foot": "ChatCarry ist ein unabhängiges Produkt. Es ist nicht mit OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity oder Alibaba verbunden und wird nicht von ihnen unterstützt. Produktnamen sind Marken ihrer Inhaber.",
  "m6T": "Du entscheidest, wie viel mitkommt",
  "m6": "Nimm eine Kurzfassung, den letzten Teil oder den Großteil des Chats mit.",
  "m7T": "Viele Chats auf einmal",
@@ -196,5 +196,9 @@
  "hls": "Die Übersicht sammelt sie. Kopiere alle auf einmal.",
  "mathT": "Mathematische Formeln",
  "math": "Sie sehen aus wie im Original, auch im PDF und auf der Webseite. Beim Kopieren bekommst du den LaTeX-Code.",
- "xOut": "Chat-Übersicht"
+ "xOut": "Chat-Übersicht",
+ "newT": "Perplexity und Google AI Studio",
+ "new": "Speichere auch dort deine Chats, und führe jeden Chat dort weiter.",
+ "intT": "Interaktive Teile aus ChatGPT",
+ "int": "Die Karte zur quadratischen Formel funktioniert auch in deiner Bibliothek. Andere interaktive Teile bleiben als Bild erhalten."
 }

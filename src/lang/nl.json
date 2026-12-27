@@ -47,7 +47,7 @@
  "q4": "Wat gebeurt er als ik de extensie verwijder?",
  "a4": "Je bewaarde chats worden dan ook verwijderd. Exporteer je bibliotheek eerst of maak een back-up.",
  "endH": "Neem je chats mee",
- "foot": "ChatCarry is een onafhankelijk product. Het is niet verbonden aan of goedgekeurd door OpenAI, Anthropic, Google, DeepSeek, xAI of Alibaba. Productnamen zijn handelsmerken van hun eigenaren.",
+ "foot": "ChatCarry is een onafhankelijk product. Het is niet verbonden aan of goedgekeurd door OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity of Alibaba. Productnamen zijn handelsmerken van hun eigenaren.",
  "m6T": "Jij kiest hoeveel je meeneemt",
  "m6": "Neem een korte versie, het recente deel of het grootste deel van de chat mee.",
  "m7T": "Veel chats tegelijk",
@@ -196,5 +196,9 @@
  "hls": "Het overzicht verzamelt ze. Kopieer ze allemaal tegelijk.",
  "mathT": "Wiskundige formules",
  "math": "Ze zien eruit als het origineel, ook in de pdf en op de webpagina. Bij het kopiëren krijg je de LaTeX-code.",
- "xOut": "Chatoverzicht"
+ "xOut": "Chatoverzicht",
+ "newT": "Perplexity en Google AI Studio",
+ "new": "Bewaar ook daar je chats, en ga er met elke chat verder.",
+ "intT": "Interactieve delen uit ChatGPT",
+ "int": "De kaart met de abc-formule werkt ook in je bibliotheek. Andere interactieve delen blijven bewaard als afbeelding."
 }

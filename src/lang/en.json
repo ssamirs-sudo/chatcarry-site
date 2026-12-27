@@ -47,7 +47,7 @@
  "q4": "What happens if I remove the extension?",
  "a4": "Your saved chats are deleted with it. Export or back up your library first.",
  "endH": "Take your chats with you",
- "foot": "ChatCarry is an independent product. It is not affiliated with or endorsed by OpenAI, Anthropic, Google, DeepSeek, xAI or Alibaba. Product names are trademarks of their owners.",
+ "foot": "ChatCarry is an independent product. It is not affiliated with or endorsed by OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity or Alibaba. Product names are trademarks of their owners.",
  "m6T": "You choose how much to bring",
  "m6": "Take a short version, the recent part or most of the chat.",
  "m7T": "Many chats at once",
@@ -196,5 +196,9 @@
  "hls": "The outline collects them. Copy them all at once.",
  "mathT": "Math formulas",
  "math": "They look like the original, also in the PDF and the web page. Copying gives you the LaTeX code.",
- "xOut": "Chat outline"
+ "xOut": "Chat outline",
+ "newT": "Perplexity and Google AI Studio",
+ "new": "Save your chats there too, and continue any chat in them.",
+ "intT": "Interactive parts from ChatGPT",
+ "int": "The quadratic formula card still works in your library. Other interactive parts are kept as a picture."
 }

@@ -47,7 +47,7 @@
  "q4": "Co się stanie, gdy usunę rozszerzenie?",
  "a4": "Zapisane czaty zostaną usunięte razem z nim. Najpierw wyeksportuj bibliotekę lub zrób jej kopię zapasową.",
  "endH": "Zabierz swoje czaty ze sobą",
- "foot": "ChatCarry to niezależny produkt. Nie jest powiązany z OpenAI, Anthropic, Google, DeepSeek, xAI ani Alibaba ani przez nie wspierany. Nazwy produktów są znakami towarowymi ich właścicieli.",
+ "foot": "ChatCarry to niezależny produkt. Nie jest powiązany z OpenAI, Anthropic, Google, DeepSeek, xAI, Perplexity ani Alibaba ani przez nie wspierany. Nazwy produktów są znakami towarowymi ich właścicieli.",
  "m6T": "Wybierasz, ile zabrać",
  "m6": "Weź krótką wersję, ostatnią część albo większość czatu.",
  "m7T": "Wiele czatów naraz",
@@ -196,5 +196,9 @@
  "hls": "Spis zbiera je razem. Skopiuj wszystkie naraz.",
  "mathT": "Wzory matematyczne",
  "math": "Wyglądają jak w oryginale, także w PDF i na stronie internetowej. Po skopiowaniu otrzymasz kod LaTeX.",
- "xOut": "Spis czatu"
+ "xOut": "Spis czatu",
+ "newT": "Perplexity i Google AI Studio",
+ "new": "Zapisuj czaty także stamtąd i kontynuuj tam dowolny czat.",
+ "intT": "Interaktywne elementy z ChatGPT",
+ "int": "Karta ze wzorem na pierwiastki równania kwadratowego działa też w bibliotece. Inne interaktywne elementy zostają jako obraz."
 }
