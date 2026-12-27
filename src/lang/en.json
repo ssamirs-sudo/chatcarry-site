@@ -157,8 +157,6 @@
  "zip": "Save one piece as a file, or all of them in folders as a .zip.",
  "pexT": "Export a project",
  "pex": "Get files any tool can read, or one file that opens in ChatCarry on another computer.",
- "guT": "Hide passwords and keys",
- "gu": "ChatCarry looks for them before text goes to another AI. It can miss some, so check the text too.",
  "remT": "Backup reminders",
  "rem": "A note in your library tells you when it is time, every week or every month.",
  "a3n": "Yes, from all six AIs. Videos from Gemini are saved in your library too. For other attached files, only the file name is saved.",
@@ -174,5 +172,18 @@
  "mean": "Describe what a chat was about, and find it even if it used other words.",
  "handT": "Create a handoff",
  "decT": "Decisions",
- "ownT": "Add your own code"
+ "ownT": "Add your own code",
+ "priH2": "Private details",
+ "priD": "Before you export a chat or take it to another AI, ChatCarry finds passwords, emails and phone numbers. You pick what to hide.",
+ "rules": "This check works by rules on your computer, so it can miss something.",
+ "nopic": "Pictures aren't checked.",
+ "patT": "Your own words and patterns",
+ "patD": "Names, customer numbers or anything else that should stay with you. They are always hidden.",
+ "wholeT": "Read the whole message",
+ "recT": "Recent searches",
+ "recD": "The last ten are kept on this computer.",
+ "webT": "Web page (.html)",
+ "webD": "A page that opens in any browser and looks like your chat.",
+ "wholeD": "See exactly what goes to the other AI before the chat opens.",
+ "design": "The pictures show the design of the next version."
 }

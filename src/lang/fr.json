@@ -157,8 +157,6 @@
  "zip": "Enregistrez un extrait en fichier, ou tous dans des dossiers en .zip.",
  "pexT": "Exporter un projet",
  "pex": "Obtenez des fichiers lisibles par tout outil, ou un seul fichier à ouvrir dans ChatCarry sur un autre ordinateur.",
- "guT": "Masquer mots de passe et clés",
- "gu": "ChatCarry les cherche avant qu’un texte parte vers une autre IA. Il peut en manquer, alors vérifiez aussi le texte.",
  "remT": "Rappels de sauvegarde",
  "rem": "Un message dans votre bibliothèque vous prévient, chaque semaine ou chaque mois.",
  "a3n": "Oui, depuis les six IA. Les vidéos de Gemini sont aussi enregistrées dans votre bibliothèque. Pour les autres fichiers joints, seul le nom est enregistré.",
@@ -174,5 +172,18 @@
  "mean": "Décrivez le sujet d’un chat et retrouvez-le, même s’il utilisait d’autres mots.",
  "handT": "Créer une passation",
  "decT": "Décisions",
- "ownT": "Ajouter votre propre code"
+ "ownT": "Ajouter votre propre code",
+ "priH2": "Données privées",
+ "priD": "Avant que vous exportiez un chat ou l'emportiez vers une autre IA, ChatCarry repère les mots de passe, les adresses e-mail et les numéros de téléphone. Vous choisissez ce qu'il faut masquer.",
+ "rules": "Cette vérification suit des règles sur votre ordinateur, elle peut donc oublier quelque chose.",
+ "nopic": "Les images ne sont pas vérifiées.",
+ "patT": "Vos propres mots et modèles",
+ "patD": "Noms, numéros de client ou tout ce qui doit rester chez vous. Ils sont toujours masqués.",
+ "wholeT": "Lire le message en entier",
+ "recT": "Recherches récentes",
+ "recD": "Les dix dernières restent sur cet ordinateur.",
+ "webT": "Page web (.html)",
+ "webD": "Une page qui s’ouvre dans tout navigateur et ressemble à votre chat.",
+ "wholeD": "Voyez exactement ce qui part vers l’autre IA avant l’ouverture du chat.",
+ "design": "Les images montrent le design de la prochaine version."
 }

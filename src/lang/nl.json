@@ -157,8 +157,6 @@
  "zip": "Bewaar één stuk als bestand, of alles in mappen als .zip.",
  "pexT": "Een project exporteren",
  "pex": "Krijg bestanden die elk programma kan lezen, of één bestand dat in ChatCarry op een andere computer opent.",
- "guT": "Wachtwoorden en sleutels verbergen",
- "gu": "ChatCarry zoekt ernaar voordat tekst naar een andere AI gaat. Het kan er een missen, dus controleer de tekst ook zelf.",
  "remT": "Herinnering voor back-ups",
  "rem": "Een melding in je bibliotheek zegt wanneer het tijd is, elke week of elke maand.",
  "a3n": "Ja, uit alle zes AI’s. Video’s uit Gemini worden ook in je bibliotheek bewaard. Van andere bijlagen wordt alleen de bestandsnaam bewaard.",
@@ -174,5 +172,18 @@
  "mean": "Beschrijf waar een chat over ging en vind hem, ook als er andere woorden in staan.",
  "handT": "Overdracht maken",
  "decT": "Besluiten",
- "ownT": "Eigen code toevoegen"
+ "ownT": "Eigen code toevoegen",
+ "priH2": "Privégegevens",
+ "priD": "Voordat je een chat exporteert of meeneemt naar een andere AI, vindt ChatCarry wachtwoorden, e-mailadressen en telefoonnummers. Jij kiest wat wordt verborgen.",
+ "rules": "Deze controle werkt met regels op je computer en kan dus iets missen.",
+ "nopic": "Afbeeldingen worden niet gecontroleerd.",
+ "patT": "Je eigen woorden en patronen",
+ "patD": "Namen, klantnummers of iets anders dat bij jou moet blijven. Ze worden altijd verborgen.",
+ "wholeT": "Hele bericht lezen",
+ "recT": "Recente zoekopdrachten",
+ "recD": "De laatste tien blijven op deze computer.",
+ "webT": "Webpagina (.html)",
+ "webD": "Een pagina die in elke browser opent en eruitziet als je chat.",
+ "wholeD": "Zie precies wat er naar de andere AI gaat voordat de chat opent.",
+ "design": "De afbeeldingen tonen het ontwerp van de volgende versie."
 }

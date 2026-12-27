@@ -157,8 +157,6 @@
  "zip": "Zapisz jeden fragment jako plik albo wszystkie w folderach jako .zip.",
  "pexT": "Eksport projektu",
  "pex": "Otrzymasz pliki, które odczyta każde narzędzie, albo jeden plik do otwarcia w ChatCarry na innym komputerze.",
- "guT": "Ukrywanie haseł i kluczy",
- "gu": "ChatCarry szuka ich, zanim tekst trafi do innej AI. Może coś pominąć, więc sprawdź też tekst.",
  "remT": "Przypomnienia o kopii",
  "rem": "Informacja w bibliotece powie Ci, kiedy pora, co tydzień lub co miesiąc.",
  "a3n": "Tak, ze wszystkich sześciu AI. Filmy z Gemini też zapisują się w bibliotece. Z innych załączników zapisywana jest tylko nazwa pliku.",
@@ -174,5 +172,18 @@
  "mean": "Opisz, o czym był czat, i znajdź go, nawet jeśli użyto w nim innych słów.",
  "handT": "Utwórz przekazanie",
  "decT": "Decyzje",
- "ownT": "Dodaj własny kod"
+ "ownT": "Dodaj własny kod",
+ "priH2": "Dane prywatne",
+ "priD": "Zanim wyeksportujesz czat lub przeniesiesz go do innej AI, ChatCarry znajdzie hasła, adresy e-mail i numery telefonów. Ty wybierasz, co ukryć.",
+ "rules": "To sprawdzanie działa według reguł na Twoim komputerze, więc może coś pominąć.",
+ "nopic": "Obrazy nie są sprawdzane.",
+ "patT": "Twoje własne słowa i wzorce",
+ "patD": "Nazwiska, numery klientów i wszystko inne, co ma zostać u Ciebie. Zawsze są ukrywane.",
+ "wholeT": "Przeczytaj całą wiadomość",
+ "recT": "Ostatnie wyszukiwania",
+ "recD": "Dziesięć ostatnich zostaje na tym komputerze.",
+ "webT": "Strona internetowa (.html)",
+ "webD": "Strona, która otwiera się w każdej przeglądarce i wygląda jak Twój czat.",
+ "wholeD": "Zobacz dokładnie, co trafi do innej AI, zanim otworzy się czat.",
+ "design": "Obrazy pokazują wygląd następnej wersji."
 }

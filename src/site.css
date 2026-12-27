@@ -106,3 +106,4 @@ footer{padding-block:32px 48px;color:var(--mut);font-size:14px}footer nav{displa
 .lang select{max-width:124px}}
 @media(max-width:600px){#from,#to,.arrow{grid-row:auto;grid-column:1/13;margin:0}#from{margin-inline-end:28px}#to{margin-inline-start:28px}#from .ai{display:none}#from .body{padding-bottom:18px}.arrow{width:56px;margin-block:-14px}.tiles,.pair .tiles,.steps,.about{grid-template-columns:minmax(0,1fr)}.wide.tile{grid-column:auto}.wide.full .art{padding:24px 0 0 24px}.wide.full .art img{width:150%;border-radius:12px 0 0 0}.btn.top{display:none}.feat .shot img{height:290px;object-fit:cover;object-position:right top}.feat:last-child .shot img{object-position:left top}.soon{padding-inline:16px;font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:600px){#private .shot img{object-position:50% 50%}}

@@ -17,10 +17,10 @@ const I = {
   ok: ico('<path d="m5 12.500 4.500 4.500L19 7.500"/>'),
 };
 // Width and height of each picture. theme.webp shows light and dark together, the others have one of each.
-const SIZE = {library: [1800, 1064], limit: [1760, 1230], long: [1800, 1006], memory: [1759, 878], save: [688, 728], auto: [688, 360], many: [688, 284], pics: [1500, 1020], import: [1000, 768], find: [1500, 1020], filters: [1000, 145], tags: [1000, 902], rename: [1000, 432], original: [1000, 170], continue: [1000, 948], much: [952, 150], summarize: [1000, 900], brief: [1000, 948], cards: [1000, 920], quote: [1000, 831], export: [440, 522], copy: [440, 144], backup: [470, 156], bar: [1240, 840], lang: [1000, 733], short: [960, 134], check: [1000, 996], tour: [1000, 970], theme: [1000, 591], project: [1800, 1064], gem: [1000, 663], handoff: [1000, 1074], slip: [1500, 1012], profile: [1800, 1064], code: [1800, 1064], versions: [1000, 982], tasks: [1800, 1064], kinds: [1000, 868], carry: [1000, 960], guard: [952, 250], join: [1000, 996], pexport: [1000, 996], meaning: [1000, 1052], codeadd: [1000, 1232], codezip: [440, 160], remind: [646, 234], decisions: [968, 446]};
+const SIZE = {library: [1800, 1064], memory: [1759, 878], limit: [1760, 1230], long: [1800, 1006], bar: [1240, 840], save: [688, 728], auto: [688, 360], many: [688, 284], pics: [1500, 1020], import: [1000, 776], find: [1500, 886], filters: [720, 540], tags: [1000, 902], rename: [1000, 440], original: [1000, 170], continue: [1000, 1016], much: [952, 150], summarize: [1000, 1120], brief: [1000, 1016], cards: [1000, 920], quote: [1000, 831], export: [440, 590], copy: [440, 144], backup: [470, 156], lang: [1000, 733], short: [1056, 143], check: [1000, 1004], tour: [1000, 1080], project: [1800, 1064], gem: [1000, 615], handoff: [1000, 1028], slip: [984, 1108], profile: [1800, 1064], code: [1800, 1064], versions: [1000, 927], tasks: [1800, 1064], kinds: [1000, 940], carry: [1000, 1064], join: [1000, 1004], pexport: [1000, 1040], meaning: [1000, 1060], codeadd: [1000, 1236], codezip: [440, 160], remind: [646, 234], decisions: [952, 446], private: [1800, 1064], patterns: [1200, 892], whole: [1000, 1236], recent: [1000, 327], webpage: [1000, 816], theme: [1000, 591]};
 // The version of the extension each newer picture's feature came with. Until "version" in site.config.json, the one in the
 // store, gets there, the page says that the feature comes in the next version.
-const SINCE = { gem: '0.8.2', project: '0.9.0', kinds: '0.9.0', carry: '0.9.0', handoff: '0.9.0', decisions: '0.9.0', join: '0.9.0', guard: '0.9.0', slip: '0.10.0', meaning: '0.10.0', profile: '0.10.0', remind: '0.10.0', code: '0.11.0', tasks: '0.11.0', versions: '0.11.0', codeadd: '0.11.0', codezip: '0.11.0', pexport: '0.11.0' };
+const SINCE = { gem: '0.8.2', project: '0.9.0', kinds: '0.9.0', carry: '0.9.0', handoff: '0.9.0', decisions: '0.9.0', join: '0.9.0', slip: '0.10.0', meaning: '0.10.0', profile: '0.10.0', remind: '0.10.0', code: '0.11.0', tasks: '0.11.0', versions: '0.11.0', codeadd: '0.11.0', codezip: '0.11.0', pexport: '0.11.0', private: '0.12.0', patterns: '0.12.0', whole: '0.12.0', recent: '0.12.0', webpage: '0.12.0' };
 const num = (v) => v.split('.').reduce((n, x) => n * 1000 + +x, 0);
 const live = (v) => !v || num(version) >= num(v);
 const TASK = '<code># Task: Launch plan for a small bakery\n\n## First request\nHelp me plan the first four weeks.\n\n## Newest question\nHere is what I have spent so far.\n\n## Newest answer\nYou have used about 60% of the budget.</code>';
@@ -94,7 +94,7 @@ ${storeUrl ? `<a class="btn top" href="${esc(storeUrl)}">${t.add}</a>` : ''}
 <section class="band" id="features"><div class="in"><div class="wide"><h2>${t.s1T}</h2><p>${t.s1}</p></div>
 ${tiles(['pics', 'lookT', 'look', 'wide full'], ['save', 'xSave', 'saveD'], ['auto', 'xAuto', 'autoD'], ['gem', 'gemT', 'gem', 'wide'], ['import', 'xImp', 'm2', 'wide'], ['many', 'm7T', 'm7'])}</div></section>
 <section class="band alt" id="find"><div class="in"><div class="wide"><h2>${t.libH}</h2><p>${t.lib}</p>${shot('library', t.libH)}</div>
-${tiles(['find', 'xFind', 'findD', 'wide full'], ['filters', 'xFilt', 'filtD', 'zoom'], ['meaning', 'meanT', 'meanD'], ['slip', 'slipT', 'slip', 'wide full'], ['tags', 'tagT', 'tag', 'full'], ['rename', 'xRen', 'renD'], ['original', 'xOrig', 'origD', 'zoom less'])}</div></section>
+${tiles(['find', 'xFind', 'findD', 'wide full'], ['filters', 'xFilt', 'filtD'], ['meaning', 'meanT', 'meanD'], ['slip', 'slipT', 'slip', 'full'], ['recent', 'recT', 'recD', 'zoom'], ['tags', 'tagT', 'tag', 'full'], ['rename', 'xRen', 'renD'], ['original', 'xOrig', 'origD', 'zoom less'])}</div></section>
 <section class="band" id="projects"><div class="in"><div class="wide">${next('project')}<h2>${t.proH}</h2><p>${t.pro}</p>${shot('project', t.proH)}</div>
 ${tiles(['kinds', 'handT', 'hand', 'wide'], ['carry', 'conT', 'conP'], ['handoff', 'pageT', 'pageD', 'full'], ['decisions', 'decT', 'dec'], ['join', 'joinT', 'join'])}</div></section>
 <section class="band alt" id="code"><div class="in">
@@ -105,16 +105,19 @@ ${tiles(['versions', 'versT', 'vers', 'full'], ['codeadd', 'ownT', 'own'], ['cod
 ${feat('lim', 'limit')}
 ${feat('lon', 'long', true, `<p>${t.warn}</p>`)}
 ${tiles(['continue', 'xCont', 'contD', 'wide'], ['much', 'm6T', 'm6'], ['summarize', 'xSum', 'xSumD'], ['brief', 'xStop', 'xStopD'], ['task', 'xFile', 'xFileD', 'md'])}</div></section>
-<section class="band alt" id="memory"><div class="in">
+<section class="band alt" id="private"><div class="in">
+<div class="feat"><div>${next('private')}<h2>${t.priH2}</h2><p>${t.priD}</p><p class="small">${t.rules} ${t.nopic}</p></div>${shot('private', t.priH2)}</div>
+${tiles(['patterns', 'patT', 'patD', 'wide'], ['whole', 'wholeT', 'wholeD'])}</div></section>
+<section class="band" id="memory"><div class="in">
 ${feat('mem', 'memory')}
 ${feat('prf', 'profile', true)}
 <div class="pair">${tiles(['cards', 'm8T', 'm8', 'full'], ['quote', 'xSel', 'selD', 'full'])}</div></div></section>
-<section class="band" id="bar"><div class="in"><div class="feat flip"><div><h2>${t.xBar}</h2><p>${t.xBarD}</p><ul class="keys">${[[I.save, 'xThis'], [I.go, 'xCont'], [I.brief, 'xSum'], [I.card, 'xMem'], [I.find, 'xSrch'], [I.auto, 'xAuto'], [I.pin, 'xOpen']].map(([i, k]) => `<li>${i}${t[k]}</li>`).join('')}</ul><p class="small">${t.barD}</p></div>${shot('bar', t.xBar)}</div></div></section>
-<section class="band alt" id="export"><div class="in"><h2>${t.m1T}</h2>
-${tiles(['export', 'm1T', 'm1'], ['copy', 'xCopy', 'copyD'], ['backup', 'xBack', 'm9'], ['pexport', 'pexT', 'pex'], ['guard', 'guT', 'gu'], ['remind', 'remT', 'rem'])}</div></section>
-<section class="band" id="settings"><div class="in"><h2>${t.setT}</h2>
+<section class="band alt" id="bar"><div class="in"><div class="feat flip"><div><h2>${t.xBar}</h2><p>${t.xBarD}</p><ul class="keys">${[[I.save, 'xThis'], [I.go, 'xCont'], [I.brief, 'xSum'], [I.card, 'xMem'], [I.find, 'xSrch'], [I.auto, 'xAuto'], [I.pin, 'xOpen']].map(([i, k]) => `<li>${i}${t[k]}</li>`).join('')}</ul><p class="small">${t.barD}</p></div>${shot('bar', t.xBar)}</div></div></section>
+<section class="band" id="export"><div class="in"><h2>${t.m1T}</h2>
+${tiles(['export', 'm1T', 'm1'], ['copy', 'xCopy', 'copyD'], ['backup', 'xBack', 'm9'], ['webpage', 'webT', 'webD', 'full'], ['pexport', 'pexT', 'pex'], ['remind', 'remT', 'rem'])}</div></section>
+<section class="band alt" id="settings"><div class="in"><h2>${t.setT}</h2>
 ${tiles(['tour', 'xTour', 'tourD', 'wide'], ['lang', 'm12T', 'm12', 'full'], ['theme', 'm10T', 'm10', 'full'], ['short', 'm11T', 'm11'], ['check', 'xChk', 'chkD'])}</div></section>
-<section class="band alt" id="start"><div class="in"><h2>${t.startT}</h2><ol class="steps">${[1, 2, 3, 4].map((n) => `<li>${n === 1 && storeUrl ? `<a href="${esc(storeUrl)}">${t.st1}</a>` : t[`st${n}`]}</li>`).join('')}</ol></div></section>
+<section class="band" id="start"><div class="in"><h2>${t.startT}</h2><ol class="steps">${[1, 2, 3, 4].map((n) => `<li>${n === 1 && storeUrl ? `<a href="${esc(storeUrl)}">${t.st1}</a>` : t[`st${n}`]}</li>`).join('')}</ol></div></section>
 <section class="band pri" id="privacy"><div class="in"><div><h2>${t.priH}</h2><p>${t.pri}</p><a href="${up}privacy.html">${t.priL}</a></div><ul>${['p1', 'p2', 'p3'].map((k) => `<li>${I.ok}${t[k]}</li>`).join('')}</ul></div></section>
 <section class="band" id="about"><div class="in"><div class="wide"><h2>${t.aT}</h2><p>${t.a}</p></div>
 <div class="about"><div class="who"><img src="${up}images/logo.svg" alt=""><h3>${t.devT}</h3><p>${by(t.dev)}</p><p><a href="${esc(github)}">${t.devL.replace('{name}', developer)}</a></p><p class="ver">ChatCarry · ${t.ver} ${version}<br>© 2026 ${developer}</p></div>
@@ -123,7 +126,7 @@ ${tiles(['tour', 'xTour', 'tourD', 'wide'], ['lang', 'm12T', 'm12', 'full'], ['t
 <section class="band alt faq" id="questions"><div class="in"><h2>${t.faqH}</h2><div>${[5, 1, 2, 6, 3, 7, 4].map((n) => `<details${n === 5 ? ' open' : ''}><summary>${t[`q${n}`]}${I.down}</summary><p>${t[`a${n}`]}</p></details>`).join('')}</div></div></section>
 <section class="band end"><div class="in"><img src="${up}images/logo.svg" alt=""><h2>${t.endH}</h2><div class="cta">${cta}</div></div></section>
 </main>
-<footer><div class="in"><nav><a href="#about">${t.about}</a>${storeUrl ? `<a href="${esc(storeUrl)}">Chrome Web Store</a>` : ''}<a href="${up}privacy.html">${t.priL}</a><a href="${issues}">${t.sup}</a></nav><p>© 2026 ${developer}. ${t.foot} ${t.imgs}</p></div></footer>
+<footer><div class="in"><nav><a href="#about">${t.about}</a>${storeUrl ? `<a href="${esc(storeUrl)}">Chrome Web Store</a>` : ''}<a href="${up}privacy.html">${t.priL}</a><a href="${issues}">${t.sup}</a></nav><p>© 2026 ${developer}. ${t.foot} ${t.imgs}${live(SINCE.private) ? '' : ` ${t.design}`}</p></div></footer>
 <script>
 ${js}</script>
 </body>

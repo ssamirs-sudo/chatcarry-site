@@ -157,8 +157,6 @@
  "zip": "Speichere ein Stück als Datei oder alle in Ordnern als .zip.",
  "pexT": "Projekt exportieren",
  "pex": "Du bekommst Dateien, die jedes Programm lesen kann, oder eine Datei, die ChatCarry auf einem anderen Computer öffnet.",
- "guT": "Passwörter und Schlüssel ausblenden",
- "gu": "ChatCarry sucht danach, bevor Text an eine andere KI geht. Es kann welche übersehen, prüfe den Text also selbst.",
  "remT": "Erinnerung an Sicherungen",
  "rem": "Ein Hinweis in deiner Bibliothek sagt dir jede Woche oder jeden Monat, wann es Zeit ist.",
  "a3n": "Ja, aus allen sechs KIs. Videos aus Gemini werden auch in deiner Bibliothek gespeichert. Bei anderen angehängten Dateien wird nur der Dateiname gespeichert.",
@@ -174,5 +172,18 @@
  "mean": "Beschreib, worum es in einem Chat ging, und finde ihn, auch wenn er andere Wörter benutzt.",
  "handT": "Übergabe erstellen",
  "decT": "Entscheidungen",
- "ownT": "Eigenen Code hinzufügen"
+ "ownT": "Eigenen Code hinzufügen",
+ "priH2": "Private Angaben",
+ "priD": "Bevor du einen Chat exportierst oder zu einer anderen KI mitnimmst, findet ChatCarry Passwörter, E-Mail-Adressen und Telefonnummern. Du wählst, was verborgen wird.",
+ "rules": "Diese Prüfung arbeitet mit Regeln auf deinem Computer und kann deshalb etwas übersehen.",
+ "nopic": "Bilder werden nicht geprüft.",
+ "patT": "Deine eigenen Wörter und Muster",
+ "patD": "Namen, Kundennummern oder alles andere, was bei dir bleiben soll. Sie werden immer verborgen.",
+ "wholeT": "Ganze Nachricht lesen",
+ "recT": "Letzte Suchen",
+ "recD": "Die letzten zehn bleiben auf diesem Computer.",
+ "webT": "Webseite (.html)",
+ "webD": "Eine Seite, die in jedem Browser aufgeht und aussieht wie dein Chat.",
+ "wholeD": "Sieh genau, was an die andere KI geht, bevor sich der Chat öffnet.",
+ "design": "Die Bilder zeigen das Design der nächsten Version."
 }

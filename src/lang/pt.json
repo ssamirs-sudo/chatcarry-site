@@ -157,8 +157,6 @@
  "zip": "Salve um trecho como arquivo, ou todos em pastas em um .zip.",
  "pexT": "Exportar um projeto",
  "pex": "Receba arquivos que qualquer ferramenta lê, ou um arquivo que abre no ChatCarry em outro computador.",
- "guT": "Ocultar senhas e chaves",
- "gu": "O ChatCarry procura por elas antes que o texto vá para outra IA. Alguma pode escapar, então confira o texto também.",
  "remT": "Lembretes de backup",
  "rem": "Um aviso na biblioteca diz quando é hora, toda semana ou todo mês.",
  "a3n": "Sim, das seis IAs. Os vídeos do Gemini também são salvos na sua biblioteca. De outros anexos, só o nome do arquivo é salvo.",
@@ -174,5 +172,18 @@
  "mean": "Descreva o assunto de um chat e encontre-o mesmo que ele use outras palavras.",
  "handT": "Criar um repasse",
  "decT": "Decisões",
- "ownT": "Adicionar seu próprio código"
+ "ownT": "Adicionar seu próprio código",
+ "priH2": "Dados privados",
+ "priD": "Antes de você exportar um chat ou levá-lo para outra IA, o ChatCarry encontra senhas, e-mails e telefones. Você escolhe o que ocultar.",
+ "rules": "Esta verificação usa regras no seu computador, então pode deixar passar algo.",
+ "nopic": "As imagens não são verificadas.",
+ "patT": "Suas próprias palavras e padrões",
+ "patD": "Nomes, números de cliente ou qualquer outra coisa que deva ficar com você. Sempre são ocultados.",
+ "wholeT": "Ler a mensagem inteira",
+ "recT": "Pesquisas recentes",
+ "recD": "As dez últimas ficam neste computador.",
+ "webT": "Página da web (.html)",
+ "webD": "Uma página que abre em qualquer navegador e tem a aparência do seu chat.",
+ "wholeD": "Veja exatamente o que vai para a outra IA antes de o chat abrir.",
+ "design": "As imagens mostram o design da próxima versão."
 }

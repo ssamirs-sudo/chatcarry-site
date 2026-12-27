@@ -157,8 +157,6 @@
  "zip": "Bir parçayı dosya olarak, hepsini klasörler hâlinde .zip olarak kaydet.",
  "pexT": "Projeyi dışa aktar",
  "pex": "Her aracın okuyabildiği dosyalar veya başka bir bilgisayarda ChatCarry ile açılan tek bir dosya al.",
- "guT": "Parolaları ve anahtarları gizle",
- "gu": "ChatCarry, metin başka bir yapay zekâya gitmeden önce bunları arar. Bazılarını kaçırabilir, metni sen de kontrol et.",
  "remT": "Yedekleme hatırlatmaları",
  "rem": "Kitaplığındaki bir not, her hafta veya her ay zamanı gelince haber verir.",
  "a3n": "Evet, altı yapay zekânın hepsinden. Gemini videoları da kitaplığına kaydedilir. Diğer ekli dosyaların yalnızca adı kaydedilir.",
@@ -174,5 +172,18 @@
  "mean": "Bir sohbetin ne hakkında olduğunu anlat, başka sözcükler geçse bile bul.",
  "handT": "Devir notu oluştur",
  "decT": "Kararlar",
- "ownT": "Kendi kodunuzu ekleyin"
+ "ownT": "Kendi kodunuzu ekleyin",
+ "priH2": "Özel bilgiler",
+ "priD": "Bir sohbeti dışa aktarmadan veya başka bir yapay zekâya taşımadan önce ChatCarry parolaları, e-postaları ve telefon numaralarını bulur. Neyin gizleneceğini siz seçersiniz.",
+ "rules": "Bu kontrol bilgisayarınızdaki kurallarla çalışır, bu yüzden bir şeyi kaçırabilir.",
+ "nopic": "Resimler kontrol edilmez.",
+ "patT": "Kendi sözcükleriniz ve kalıplarınız",
+ "patD": "Adlar, müşteri numaraları veya sizde kalması gereken başka her şey. Her zaman gizlenirler.",
+ "wholeT": "Mesajın tamamını oku",
+ "recT": "Son aramalar",
+ "recD": "Son on arama bu bilgisayarda tutulur.",
+ "webT": "Web sayfası (.html)",
+ "webD": "Her tarayıcıda açılan ve sohbetin gibi görünen bir sayfa.",
+ "wholeD": "Sohbet açılmadan önce diğer yapay zekâya tam olarak ne gittiğini gör.",
+ "design": "Görseller bir sonraki sürümün tasarımını gösterir."
 }
