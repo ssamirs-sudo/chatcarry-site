@@ -14,6 +14,7 @@ Live at https://ssamirs-sudo.github.io/chatcarry-site/
 - `src/privacy.html`: the privacy policy. Keep it the same as `store/privacy.html` in the extension.
 - `src/site.css` and `src/site.js`: the design, the language menu and the demo.
 - `src/goodbye.json` and `src/goodbye.js`: the page that opens when someone removes the extension, in all languages. Its questions show once `goodbyeForm` in `site.config.json` has the Google Form's `action` (ends in `/formResponse`) and its entry numbers (`entry.123`) for `reasons`, `more` and `version`.
+- `src/signature.svg`: the signature on that page, the name drawn with the font Homemade Apple (Apache License 2.0).
 - `images`: the pictures, most in a light and a dark version. A new size also goes in `SIZE` in `build.mjs`.
 - `site.config.json`: the site's address, the Chrome Web Store link, the version shown in About and the developer.
 
