@@ -1,7 +1,7 @@
 // Writes the pages at the root of this repository from src/. Run: node build.mjs
 import fs from 'node:fs';
 const read = (p) => fs.readFileSync(new URL(p, import.meta.url), 'utf8');
-const { siteUrl, storeUrl, version, developer, github } = JSON.parse(read('site.config.json'));
+const { siteUrl, storeUrl, version, developer, github, goodbyeForm: form } = JSON.parse(read('site.config.json'));
 const preview = process.argv.includes('--preview'); // Links name index.html, for hosts that don't open folders.
 const out = process.argv.find((a) => a.startsWith('--out='))?.slice(6) || new URL('.', import.meta.url).pathname;
 const LANGS = [['de', 'Deutsch'], ['en', 'English'], ['es', 'Español'], ['fr', 'Français'], ['it', 'Italiano'], ['ja', '日本語'], ['ko', '한국어'], ['nl', 'Nederlands'], ['pl', 'Polski'], ['pt', 'Português', 'pt-BR'], ['ru', 'Русский'], ['tr', 'Türkçe'], ['uk', 'Українська'], ['zh', '中文', 'zh-CN'], ['hi', 'हिन्दी'], ['id', 'Bahasa Indonesia']];
@@ -145,5 +145,30 @@ ${js}</script>
 </body>
 </html>
 `);
+// The page that opens when someone removes the extension: goodbye.html?v=0.12.1&lang=de. One file holds all the languages.
+// The questions show only when site.config.json has the Google Form they go to.
+const bye = JSON.parse(read('src/goodbye.json')); const g = bye.en;
+// These must be the same as the answers in the form, letter by letter.
+const REASONS = ["It didn't work on my AI site", 'A saved chat looked wrong or was incomplete', 'A feature I need is missing', 'It was hard to use', 'I have privacy concerns', 'It slowed down my browser', 'I only needed it once'];
+const ask = form.action && form.reasons && form.more;
+const say = (k, tag = 'span', x = '') => `<${tag} data-t="${k}"${x}>${g[k]}</${tag}>`;
+put('goodbye.html', `${head({ lang: 'en', title: g.title, desc: g.thanks, path: 'goodbye.html', up: '' }).replace('<link rel="canonical"', '<meta name="robots" content="noindex">\n<link rel="canonical"')}<header><div class="in"><a class="brand" id="home" href="${link('en', 'en')}"><img src="images/logo.svg" alt="">ChatCarry</a>
+<div class="lang"><select id="tongue" aria-label="${en.lang}">${LANGS.map(([c, n, l = c]) => `<option value="${c}" lang="${l}">${n}</option>`).join('')}</select>${I.down}</div>
+<button class="tog" id="theme" aria-label="${en.theme}" title="${en.theme}">${I.theme}</button></div></header>
+<main>
+<section class="hero bye"><div class="in"><div class="say">${say('title', 'h1')}${say('thanks', 'p', ' class="lead"')}<div class="cta"><a class="btn" href="${esc(storeUrl)}">${say('again')}</a></div></div>
+<div class="note">${say('saved', 'h2')}${say('gone', 'p')}${say('have', 'h3')}<ol>${say('s1', 'li')}${say('s2', 'li')}${say('s3', 'li')}</ol></div></div></section>
+${ask ? `<section class="band"><form class="in why" id="why">${say('why', 'h2')}${say('many', 'p')}<div class="reasons">${REASONS.map((r, i) => `<label><input type="checkbox" name="r" value="${esc(r)}">${say(`r${i + 1}`)}</label>`).join('')}</div>
+<label for="more">${say('more')}</label><textarea id="more" rows="4" maxlength="1000"></textarea>${say('note', 'p', ' class="small"')}<button class="btn send" disabled>${say('send')}</button><p id="sent" role="status"></p></form></section>` : ''}
+<section class="band ${ask ? 'alt ' : ''}ask"><div class="in"><p><a href="https://github.com/ssamirs-sudo/chatcarry-site/issues">${say('issue')}</a></p></div></section>
+</main>
+<footer><div class="in"><p>© 2026 ${developer}.</p></div></footer>
+<script>
+${js}
+const T = ${JSON.stringify(bye).replace(/</g, '\\u003c')}; const TAGS = ${JSON.stringify(Object.fromEntries(LANGS.map(([c, , l = c]) => [c, l])))}; const FORM = ${JSON.stringify(ask ? form : null)};
+${read('src/goodbye.js')}</script>
+</body>
+</html>
+`);
 put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...LANGS.map(([c]) => dir(c)), 'privacy.html'].map((p) => `<url><loc>${siteUrl}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
-console.log(`${LANGS.length} home pages, privacy.html and sitemap.xml written${storeUrl ? '' : '. No storeUrl yet, so pages say "coming soon"'}`);
+console.log(`${LANGS.length} home pages, privacy.html, goodbye.html and sitemap.xml written${storeUrl ? '' : '. No storeUrl yet, so pages say "coming soon"'}`);
