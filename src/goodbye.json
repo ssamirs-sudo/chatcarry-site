@@ -23,7 +23,9 @@
   "note": "Please don’t write names, email addresses or other personal details. Your answers go to a Google Form, together with the ChatCarry version and language.",
   "send": "Send",
   "done": "Thank you. Your answer helps make ChatCarry better.",
-  "fail": "Your answer couldn’t be sent. Please try again."
+  "fail": "Your answer couldn’t be sent. Please try again.",
+  "hi": "Hi, I’m Saurabh, I made ChatCarry. Thank you for trying it.",
+  "tell": "Please tell me what went wrong, so I can fix it."
  },
  "de": {
   "title": "ChatCarry wurde entfernt",
@@ -49,7 +51,9 @@
   "note": "Schreib bitte keine Namen, E-Mail-Adressen oder anderen persönlichen Angaben. Deine Antworten gehen zusammen mit Version und Sprache von ChatCarry an ein Google-Formular.",
   "send": "Senden",
   "done": "Danke. Deine Antwort hilft, ChatCarry besser zu machen.",
-  "fail": "Deine Antwort konnte nicht gesendet werden. Versuch es bitte noch einmal."
+  "fail": "Deine Antwort konnte nicht gesendet werden. Versuch es bitte noch einmal.",
+  "hi": "Hallo, ich bin Saurabh und habe ChatCarry entwickelt. Danke, dass du es ausprobiert hast.",
+  "tell": "Bitte sag mir, was nicht gut lief, damit ich es verbessern kann."
  },
  "es": {
   "title": "ChatCarry se ha eliminado",
@@ -75,7 +79,9 @@
   "note": "No escribas nombres, correos electrónicos ni otros datos personales. Tus respuestas van a un formulario de Google, junto con la versión y el idioma de ChatCarry.",
   "send": "Enviar",
   "done": "Gracias. Tu respuesta ayuda a mejorar ChatCarry.",
-  "fail": "No se pudo enviar tu respuesta. Inténtalo de nuevo."
+  "fail": "No se pudo enviar tu respuesta. Inténtalo de nuevo.",
+  "hi": "Hola, soy Saurabh y he creado ChatCarry. Gracias por probarlo.",
+  "tell": "Cuéntame qué falló para que pueda arreglarlo."
  },
  "fr": {
   "title": "ChatCarry a été supprimé",
@@ -101,7 +107,9 @@
   "note": "N’écrivez pas de noms, d’adresses e-mail ni d’autres données personnelles. Vos réponses vont dans un formulaire Google, avec la version et la langue de ChatCarry.",
   "send": "Envoyer",
   "done": "Merci. Votre réponse aide à améliorer ChatCarry.",
-  "fail": "Votre réponse n’a pas pu être envoyée. Veuillez réessayer."
+  "fail": "Votre réponse n’a pas pu être envoyée. Veuillez réessayer.",
+  "hi": "Bonjour, je suis Saurabh et j’ai créé ChatCarry. Merci de l’avoir essayé.",
+  "tell": "Dites-moi ce qui n’a pas marché, pour que je puisse le corriger."
  },
  "it": {
   "title": "ChatCarry è stato rimosso",
@@ -127,7 +135,9 @@
   "note": "Non scrivere nomi, indirizzi email o altri dati personali. Le risposte vanno in un modulo Google, insieme alla versione e alla lingua di ChatCarry.",
   "send": "Invia",
   "done": "Grazie. La tua risposta aiuta a migliorare ChatCarry.",
-  "fail": "Non è stato possibile inviare la risposta. Riprova."
+  "fail": "Non è stato possibile inviare la risposta. Riprova.",
+  "hi": "Ciao, sono Saurabh e ho creato ChatCarry. Grazie per averlo provato.",
+  "tell": "Dimmi che cosa non ha funzionato, così posso sistemarlo."
  },
  "ja": {
   "title": "ChatCarryを削除しました",
@@ -153,7 +163,9 @@
   "note": "名前、メールアドレスなどの個人情報は書かないでください。回答はChatCarryのバージョンと言語と一緒にGoogleフォームに送られます。",
   "send": "送信",
   "done": "ありがとうございます。いただいた回答をChatCarryの改善に役立てます。",
-  "fail": "回答を送信できませんでした。もう一度お試しください。"
+  "fail": "回答を送信できませんでした。もう一度お試しください。",
+  "hi": "こんにちは、ChatCarryを作ったSaurabhです。お試しいただき、ありがとうございました。",
+  "tell": "改善できるように、うまくいかなかったことを教えてください。"
  },
  "ko": {
   "title": "ChatCarry가 삭제되었습니다",
@@ -179,7 +191,9 @@
   "note": "이름, 이메일 주소 등 개인정보는 쓰지 마세요. 답변은 ChatCarry 버전 및 언어와 함께 Google 설문지로 전송됩니다.",
   "send": "보내기",
   "done": "감사합니다. 답변은 ChatCarry를 개선하는 데 도움이 됩니다.",
-  "fail": "답변을 보내지 못했습니다. 다시 시도해 주세요."
+  "fail": "답변을 보내지 못했습니다. 다시 시도해 주세요.",
+  "hi": "안녕하세요, ChatCarry를 만든 Saurabh입니다. 사용해 주셔서 감사합니다.",
+  "tell": "고칠 수 있도록 무엇이 문제였는지 알려 주세요."
  },
  "nl": {
   "title": "ChatCarry is verwijderd",
@@ -205,7 +219,9 @@
   "note": "Schrijf geen namen, e-mailadressen of andere persoonlijke gegevens op. Je antwoorden gaan samen met de versie en taal van ChatCarry naar een Google-formulier.",
   "send": "Versturen",
   "done": "Bedankt. Je antwoord helpt om ChatCarry beter te maken.",
-  "fail": "Je antwoord kon niet worden verstuurd. Probeer het nog eens."
+  "fail": "Je antwoord kon niet worden verstuurd. Probeer het nog eens.",
+  "hi": "Hoi, ik ben Saurabh en ik heb ChatCarry gemaakt. Bedankt dat je het hebt geprobeerd.",
+  "tell": "Laat me weten wat er misging, dan kan ik het oplossen."
  },
  "pl": {
   "title": "Usunięto ChatCarry",
@@ -231,7 +247,9 @@
   "note": "Nie podawaj imion, adresów e-mail ani innych danych osobowych. Odpowiedzi trafiają do Formularza Google razem z wersją i językiem ChatCarry.",
   "send": "Wyślij",
   "done": "Dziękujemy. Twoja odpowiedź pomaga ulepszać ChatCarry.",
-  "fail": "Nie udało się wysłać odpowiedzi. Spróbuj ponownie."
+  "fail": "Nie udało się wysłać odpowiedzi. Spróbuj ponownie.",
+  "hi": "Cześć, jestem Saurabh, ChatCarry to mój projekt. Dziękuję za wypróbowanie.",
+  "tell": "Napisz mi, co poszło nie tak, a postaram się to naprawić."
  },
  "pt": {
   "title": "O ChatCarry foi removido",
@@ -257,7 +275,9 @@
   "note": "Não escreva nomes, e-mails nem outros dados pessoais. Suas respostas vão para um Formulário Google, junto com a versão e o idioma do ChatCarry.",
   "send": "Enviar",
   "done": "Obrigado. Sua resposta ajuda a melhorar o ChatCarry.",
-  "fail": "Não foi possível enviar sua resposta. Tente de novo."
+  "fail": "Não foi possível enviar sua resposta. Tente de novo.",
+  "hi": "Oi, eu sou Saurabh e criei o ChatCarry. Agradeço por você ter experimentado.",
+  "tell": "Conte para mim o que deu errado, para que eu possa corrigir."
  },
  "ru": {
   "title": "ChatCarry удалён",
@@ -283,7 +303,9 @@
   "note": "Не указывайте имена, адреса почты и другие личные данные. Ответы отправляются в Google Форму вместе с версией и языком ChatCarry.",
   "send": "Отправить",
   "done": "Спасибо. Ваш ответ помогает сделать ChatCarry лучше.",
-  "fail": "Не удалось отправить ответ. Попробуйте ещё раз."
+  "fail": "Не удалось отправить ответ. Попробуйте ещё раз.",
+  "hi": "Здравствуйте, меня зовут Saurabh, ChatCarry — моя разработка. Спасибо, что попробовали.",
+  "tell": "Расскажите, что пошло не так, чтобы это можно было исправить."
  },
  "tr": {
   "title": "ChatCarry kaldırıldı",
@@ -309,7 +331,9 @@
   "note": "Lütfen ad, e-posta adresi veya başka kişisel bilgi yazma. Yanıtların, ChatCarry sürümü ve diliyle birlikte bir Google Formu’na gider.",
   "send": "Gönder",
   "done": "Teşekkürler. Yanıtın ChatCarry’yi geliştirmeye yardımcı oluyor.",
-  "fail": "Yanıtın gönderilemedi. Lütfen tekrar dene."
+  "fail": "Yanıtın gönderilemedi. Lütfen tekrar dene.",
+  "hi": "Merhaba, ben Saurabh. ChatCarry’yi ben yaptım. Denediğin için teşekkürler.",
+  "tell": "Düzeltebilmem için lütfen neyin ters gittiğini anlat."
  },
  "uk": {
   "title": "ChatCarry видалено",
@@ -335,7 +359,9 @@
   "note": "Не вказуйте імен, адрес пошти чи інших особистих даних. Відповіді надходять у Google Форму разом із версією та мовою ChatCarry.",
   "send": "Надіслати",
   "done": "Дякуємо. Ваша відповідь допомагає покращити ChatCarry.",
-  "fail": "Не вдалося надіслати відповідь. Спробуйте ще раз."
+  "fail": "Не вдалося надіслати відповідь. Спробуйте ще раз.",
+  "hi": "Вітаю, мене звати Saurabh, ChatCarry — моя розробка. Дякую, що спробували.",
+  "tell": "Розкажіть, що пішло не так, щоб це можна було виправити."
  },
  "zh": {
   "title": "ChatCarry 已移除",
@@ -361,7 +387,9 @@
   "note": "请不要填写姓名、邮箱地址或其他个人信息。您的回答会连同 ChatCarry 的版本号和语言一起发送到 Google 表单。",
   "send": "发送",
   "done": "谢谢。您的回答有助于改进 ChatCarry。",
-  "fail": "回答未能发送，请重试。"
+  "fail": "回答未能发送，请重试。",
+  "hi": "您好，我是 Saurabh，ChatCarry 的开发者。感谢您的试用。",
+  "tell": "请告诉我哪里出了问题，方便我改进。"
  },
  "hi": {
   "title": "ChatCarry हटा दिया गया है",
@@ -387,7 +415,9 @@
   "note": "कृपया नाम, ईमेल पता या कोई और निजी जानकारी न लिखें। आपके जवाब ChatCarry के वर्शन और भाषा के साथ एक Google Form में जाते हैं।",
   "send": "भेजें",
   "done": "धन्यवाद। आपका जवाब ChatCarry को बेहतर बनाने में मदद करता है।",
-  "fail": "आपका जवाब भेजा नहीं जा सका। कृपया फिर से कोशिश करें।"
+  "fail": "आपका जवाब भेजा नहीं जा सका। कृपया फिर से कोशिश करें।",
+  "hi": "नमस्ते, मेरा नाम Saurabh है और ChatCarry मेरा बनाया हुआ है। इसे आज़माने के लिए धन्यवाद।",
+  "tell": "कृपया बताएँ कि क्या ठीक नहीं रहा, ताकि उसे ठीक किया जा सके।"
  },
  "id": {
   "title": "ChatCarry telah dihapus",
@@ -413,6 +443,8 @@
   "note": "Jangan tulis nama, alamat email, atau data pribadi lain. Jawaban Anda dikirim ke Google Form bersama versi dan bahasa ChatCarry.",
   "send": "Kirim",
   "done": "Terima kasih. Jawaban Anda membantu membuat ChatCarry lebih baik.",
-  "fail": "Jawaban Anda tidak terkirim. Silakan coba lagi."
+  "fail": "Jawaban Anda tidak terkirim. Silakan coba lagi.",
+  "hi": "Halo, saya Saurabh, pembuat ChatCarry. Terima kasih sudah mencobanya.",
+  "tell": "Beri tahu saya apa yang bermasalah, supaya bisa saya perbaiki."
  }
 }

@@ -158,9 +158,9 @@ put('goodbye.html', `${head({ lang: 'en', title: g.title, desc: g.thanks, path: 
 <main>
 <section class="hero bye"><div class="in"><div class="say">${say('title', 'h1')}${say('thanks', 'p', ' class="lead"')}<div class="cta"><a class="btn" href="${esc(storeUrl)}">${say('again')}</a></div></div>
 <div class="note">${say('saved', 'h2')}${say('gone', 'p')}${say('have', 'h3')}<ol>${say('s1', 'li')}${say('s2', 'li')}${say('s3', 'li')}</ol></div></div></section>
-${ask ? `<section class="band"><form class="in why" id="why">${say('why', 'h2')}${say('many', 'p')}<div class="reasons">${REASONS.map((r, i) => `<label><input type="checkbox" name="r" value="${esc(r)}">${say(`r${i + 1}`)}</label>`).join('')}</div>
-<label for="more">${say('more')}</label><textarea id="more" rows="4" maxlength="1000"></textarea>${say('note', 'p', ' class="small"')}<button class="btn send" disabled>${say('send')}</button><p id="sent" role="status"></p></form></section>` : ''}
-<section class="band ${ask ? 'alt ' : ''}ask"><div class="in"><p><a href="https://github.com/ssamirs-sudo/chatcarry-site/issues">${say('issue')}</a></p></div></section>
+<section class="band"><div class="in talk">${ask ? `<form class="why" id="why">${say('why', 'h2')}${say('many', 'p')}<div class="reasons">${REASONS.map((r, i) => `<label><input type="checkbox" name="r" value="${esc(r)}">${say(`r${i + 1}`)}</label>`).join('')}</div>
+<label for="more">${say('more')}</label><textarea id="more" rows="4" maxlength="1000"></textarea>${say('note', 'p', ' class="small"')}<button class="btn send" disabled>${say('send')}</button><p id="sent" role="status"></p></form>` : ''}<aside class="letter"><img src="images/saurabh.jpg" alt="${developer}" width="112" height="112">${say('hi', 'p')}${ask ? say('tell', 'p') : ''}<p class="sign">${developer}</p></aside></div></section>
+<section class="band alt ask"><div class="in"><p><a href="https://github.com/ssamirs-sudo/chatcarry-site/issues">${say('issue')}</a></p></div></section>
 </main>
 <footer><div class="in"><p>© 2026 ${developer}.</p></div></footer>
 <script>
