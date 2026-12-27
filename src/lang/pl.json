@@ -185,5 +185,16 @@
  "webT": "Strona internetowa (.html)",
  "webD": "Strona, która otwiera się w każdej przeglądarce i wygląda jak Twój czat.",
  "wholeD": "Zobacz dokładnie, co trafi do innej AI, zanim otworzy się czat.",
- "design": "Obrazy pokazują wygląd następnej wersji."
+ "design": "Obrazy pokazują wygląd następnej wersji.",
+ "outH": "Znajdź każde pytanie w długim czacie",
+ "out": "Spis czatu pokazuje wszystkie Twoje pytania. Kliknij jedno, aby do niego przejść.",
+ "jumpT": "Spis na stronach AI",
+ "jump": "Otwórz listę z paska i przejdź do wcześniejszego pytania podczas rozmowy.",
+ "hlT": "Wyróżnij to, co ważne",
+ "hl": "Zaznacz słowa w zapisanym czacie i oznacz je jednym z czterech kolorów.",
+ "hlsT": "Wszystkie wyróżnienia na jednej liście",
+ "hls": "Spis zbiera je razem. Skopiuj wszystkie naraz.",
+ "mathT": "Wzory matematyczne",
+ "math": "Wyglądają jak w oryginale, także w PDF i na stronie internetowej. Po skopiowaniu otrzymasz kod LaTeX.",
+ "xOut": "Spis czatu"
 }

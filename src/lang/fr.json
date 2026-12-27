@@ -185,5 +185,16 @@
  "webT": "Page web (.html)",
  "webD": "Une page qui s’ouvre dans tout navigateur et ressemble à votre chat.",
  "wholeD": "Voyez exactement ce qui part vers l’autre IA avant l’ouverture du chat.",
- "design": "Les images montrent le design de la prochaine version."
+ "design": "Les images montrent le design de la prochaine version.",
+ "outH": "Retrouvez chaque question d’un long chat",
+ "out": "Le plan du chat affiche toutes les questions que vous avez posées. Cliquez sur l’une d’elles pour y aller.",
+ "jumpT": "Le plan sur les pages d’IA",
+ "jump": "Ouvrez la liste depuis la barre et revenez à une question précédente pendant le chat.",
+ "hlT": "Surlignez l’essentiel",
+ "hl": "Sélectionnez des mots dans un chat enregistré et surlignez-les dans l’une des quatre couleurs.",
+ "hlsT": "Tous les surlignages dans une liste",
+ "hls": "Le plan les rassemble. Copiez-les tous en une fois.",
+ "mathT": "Formules mathématiques",
+ "math": "Elles ressemblent à l’original, y compris dans le PDF et la page web. La copie donne le code LaTeX.",
+ "xOut": "Plan du chat"
 }

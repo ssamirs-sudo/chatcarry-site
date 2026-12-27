@@ -185,5 +185,16 @@
  "webT": "Web page (.html)",
  "webD": "A page that opens in any browser and looks like your chat.",
  "wholeD": "See exactly what goes to the other AI before the chat opens.",
- "design": "The pictures show the design of the next version."
+ "design": "The pictures show the design of the next version.",
+ "outH": "Find any question in a long chat",
+ "out": "The chat outline lists every question you asked. Click one to jump to it.",
+ "jumpT": "The outline on AI pages",
+ "jump": "Open the list from the bar and jump to an earlier question while you chat.",
+ "hlT": "Highlight what matters",
+ "hl": "Select words in a saved chat and mark them in one of four colors.",
+ "hlsT": "All highlights in one list",
+ "hls": "The outline collects them. Copy them all at once.",
+ "mathT": "Math formulas",
+ "math": "They look like the original, also in the PDF and the web page. Copying gives you the LaTeX code.",
+ "xOut": "Chat outline"
 }

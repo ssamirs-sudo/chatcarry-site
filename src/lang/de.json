@@ -185,5 +185,16 @@
  "webT": "Webseite (.html)",
  "webD": "Eine Seite, die in jedem Browser aufgeht und aussieht wie dein Chat.",
  "wholeD": "Sieh genau, was an die andere KI geht, bevor sich der Chat öffnet.",
- "design": "Die Bilder zeigen das Design der nächsten Version."
+ "design": "Die Bilder zeigen das Design der nächsten Version.",
+ "outH": "Finde jede Frage in einem langen Chat",
+ "out": "Die Chat-Übersicht zeigt alle Fragen, die du gestellt hast. Klick auf eine, um dorthin zu springen.",
+ "jumpT": "Die Übersicht auf KI-Seiten",
+ "jump": "Öffne die Liste über die Leiste und springe beim Chatten zu einer früheren Frage.",
+ "hlT": "Markiere, was wichtig ist",
+ "hl": "Wähle Wörter in einem gespeicherten Chat aus und markiere sie in einer von vier Farben.",
+ "hlsT": "Alle Markierungen in einer Liste",
+ "hls": "Die Übersicht sammelt sie. Kopiere alle auf einmal.",
+ "mathT": "Mathematische Formeln",
+ "math": "Sie sehen aus wie im Original, auch im PDF und auf der Webseite. Beim Kopieren bekommst du den LaTeX-Code.",
+ "xOut": "Chat-Übersicht"
 }

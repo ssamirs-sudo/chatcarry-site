@@ -185,5 +185,16 @@
  "webT": "Webpagina (.html)",
  "webD": "Een pagina die in elke browser opent en eruitziet als je chat.",
  "wholeD": "Zie precies wat er naar de andere AI gaat voordat de chat opent.",
- "design": "De afbeeldingen tonen het ontwerp van de volgende versie."
+ "design": "De afbeeldingen tonen het ontwerp van de volgende versie.",
+ "outH": "Vind elke vraag in een lange chat",
+ "out": "Het chatoverzicht toont alle vragen die je hebt gesteld. Klik op een vraag om ernaartoe te gaan.",
+ "jumpT": "Het overzicht op AI-pagina’s",
+ "jump": "Open de lijst via de balk en ga tijdens het chatten naar een eerdere vraag.",
+ "hlT": "Markeer wat belangrijk is",
+ "hl": "Selecteer woorden in een bewaarde chat en markeer ze in een van vier kleuren.",
+ "hlsT": "Alle markeringen in één lijst",
+ "hls": "Het overzicht verzamelt ze. Kopieer ze allemaal tegelijk.",
+ "mathT": "Wiskundige formules",
+ "math": "Ze zien eruit als het origineel, ook in de pdf en op de webpagina. Bij het kopiëren krijg je de LaTeX-code.",
+ "xOut": "Chatoverzicht"
 }

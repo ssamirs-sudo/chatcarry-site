@@ -185,5 +185,16 @@
  "webT": "Página web (.html)",
  "webD": "Una página que se abre en cualquier navegador y se ve como tu chat.",
  "wholeD": "Mira exactamente qué va a la otra IA antes de que se abra el chat.",
- "design": "Las imágenes muestran el diseño de la próxima versión."
+ "design": "Las imágenes muestran el diseño de la próxima versión.",
+ "outH": "Encuentra cualquier pregunta en un chat largo",
+ "out": "El índice del chat muestra todas las preguntas que hiciste. Haz clic en una para ir a ella.",
+ "jumpT": "El índice en las páginas de IA",
+ "jump": "Abre la lista desde la barra y salta a una pregunta anterior mientras chateas.",
+ "hlT": "Resalta lo importante",
+ "hl": "Selecciona palabras en un chat guardado y márcalas con uno de cuatro colores.",
+ "hlsT": "Todo lo resaltado en una lista",
+ "hls": "El índice lo reúne. Cópialo todo de una vez.",
+ "mathT": "Fórmulas matemáticas",
+ "math": "Se ven como en el original, también en el PDF y en la página web. Al copiarlas obtienes el código LaTeX.",
+ "xOut": "Índice del chat"
 }

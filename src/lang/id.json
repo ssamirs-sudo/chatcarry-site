@@ -185,5 +185,16 @@
  "webT": "Halaman web (.html)",
  "webD": "Halaman yang terbuka di browser apa pun dan tampak seperti chat Anda.",
  "wholeD": "Lihat persis apa yang dikirim ke AI lain sebelum chat terbuka.",
- "design": "Gambar menampilkan desain versi berikutnya."
+ "design": "Gambar menampilkan desain versi berikutnya.",
+ "outH": "Temukan pertanyaan mana pun di chat panjang",
+ "out": "Daftar isi chat menampilkan semua pertanyaan Anda. Klik salah satu untuk menuju ke sana.",
+ "jumpT": "Daftar isi di halaman AI",
+ "jump": "Buka daftar dari bilah dan lompat ke pertanyaan sebelumnya saat Anda mengobrol.",
+ "hlT": "Sorot yang penting",
+ "hl": "Pilih kata di chat tersimpan dan tandai dengan salah satu dari empat warna.",
+ "hlsT": "Semua sorotan dalam satu daftar",
+ "hls": "Daftar isi mengumpulkannya. Salin semuanya sekaligus.",
+ "mathT": "Rumus matematika",
+ "math": "Tampil seperti aslinya, juga di PDF dan halaman web. Saat disalin, Anda mendapat kode LaTeX.",
+ "xOut": "Daftar isi chat"
 }

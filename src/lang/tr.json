@@ -185,5 +185,16 @@
  "webT": "Web sayfası (.html)",
  "webD": "Her tarayıcıda açılan ve sohbetin gibi görünen bir sayfa.",
  "wholeD": "Sohbet açılmadan önce diğer yapay zekâya tam olarak ne gittiğini gör.",
- "design": "Görseller bir sonraki sürümün tasarımını gösterir."
+ "design": "Görseller bir sonraki sürümün tasarımını gösterir.",
+ "outH": "Uzun bir sohbette her soruyu bul",
+ "out": "Sohbet içeriği, sorduğun tüm soruları listeler. Gitmek için birine tıkla.",
+ "jumpT": "Yapay zekâ sayfalarında liste",
+ "jump": "Çubuktan listeyi aç ve sohbet ederken önceki bir soruya git.",
+ "hlT": "Önemli olanı vurgula",
+ "hl": "Kayıtlı bir sohbette kelimeleri seç ve dört renkten biriyle işaretle.",
+ "hlsT": "Tüm vurgular tek listede",
+ "hls": "Hepsi bir arada görünür. Tümünü tek seferde kopyala.",
+ "mathT": "Matematik formülleri",
+ "math": "PDF’de ve web sayfasında da özgün hâlleri gibi görünürler. Kopyaladığında LaTeX kodunu alırsın.",
+ "xOut": "Sohbet içeriği"
 }
