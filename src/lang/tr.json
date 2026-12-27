@@ -200,5 +200,6 @@
  "newT": "Perplexity ve Google AI Studio",
  "new": "Oradaki sohbetlerini de kaydet ve her sohbeti orada sürdür.",
  "intT": "ChatGPT’nin etkileşimli bölümleri",
- "int": "İkinci derece denklem formülü kartı kitaplığında da çalışır. Diğer etkileşimli bölümler resim olarak saklanır."
+ "int": "İkinci derece denklem formülü kartı, kaydırıcıları ve grafiğiyle kitaplığında da çalışır. Diğer bölümler, kaydettiğin sırada sayfadaysa resim olarak saklanır.",
+ "a3x": "Perplexity’nin web’de bulduğu görseller kaydedilmez, Google AI Studio’ya yüklenen dosyaların ise yalnızca adı kaydedilir."
 }

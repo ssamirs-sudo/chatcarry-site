@@ -200,5 +200,6 @@
  "newT": "Perplexity et Google AI Studio",
  "new": "Enregistrez aussi vos chats de ces sites, et continuez-y n’importe quel chat.",
  "intT": "Éléments interactifs de ChatGPT",
- "int": "La carte de la formule quadratique fonctionne encore dans votre bibliothèque. Les autres éléments interactifs sont conservés en image."
+ "int": "La carte de la formule quadratique fonctionne encore dans votre bibliothèque, avec ses curseurs et son graphique. Les autres éléments sont conservés en image s’ils sont sur la page au moment de l’enregistrement.",
+ "a3x": "Les images que Perplexity trouve sur le web ne sont pas enregistrées, et pour les fichiers importés dans Google AI Studio, seul le nom l’est."
 }
