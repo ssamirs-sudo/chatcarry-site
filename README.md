@@ -18,6 +18,6 @@ Live at https://ssamirs-sudo.github.io/chatcarry-site/
 
 ## When a new version of the extension is published
 
-Change `version` in `site.config.json`, add new features to `build.mjs` and `src/lang`, and build again. If `storeUrl` is empty, every page shows "Coming soon" in place of the button.
+Change `version` in `site.config.json` and build again. Features marked "In the next version" lose that mark when `version` reaches theirs in `SINCE` in `build.mjs`. For a new feature, add its picture, its words in `src/lang` and its version in `SINCE`. If `storeUrl` is empty, every page shows "Coming soon" in place of the button.
 
 © 2026 Saurabh Samir. All rights reserved.
