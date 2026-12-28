@@ -201,5 +201,7 @@
  "new": "Simpan juga chat Anda dari sana, dan lanjutkan chat apa pun di sana.",
  "intT": "Bagian interaktif dari ChatGPT",
  "int": "Kartu rumus kuadrat tetap berfungsi di perpustakaan Anda, lengkap dengan penggeser dan grafik. Bagian lain disimpan sebagai gambar jika ada di halaman saat Anda menyimpan.",
- "a3x": "Gambar yang ditemukan Perplexity di web tidak disimpan, dan untuk file yang diunggah ke Google AI Studio hanya namanya yang disimpan."
+ "a3x": "Gambar yang ditemukan Perplexity di web tidak disimpan, dan untuk file yang diunggah ke Google AI Studio hanya namanya yang disimpan.",
+ "guide": "Panduan",
+ "guideL": "Tonton panduan video"
 }

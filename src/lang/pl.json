@@ -201,5 +201,7 @@
  "new": "Zapisuj czaty także stamtąd i kontynuuj tam dowolny czat.",
  "intT": "Interaktywne elementy z ChatGPT",
  "int": "Karta ze wzorem na pierwiastki równania kwadratowego działa też w bibliotece, razem z suwakami i wykresem. Inne elementy zostają jako obraz, jeśli są na stronie w chwili zapisu.",
- "a3x": "Obrazy, które Perplexity znajduje w sieci, nie są zapisywane, a z plików przesłanych do Google AI Studio zapisywana jest tylko nazwa."
+ "a3x": "Obrazy, które Perplexity znajduje w sieci, nie są zapisywane, a z plików przesłanych do Google AI Studio zapisywana jest tylko nazwa.",
+ "guide": "Poradnik",
+ "guideL": "Obejrzyj poradnik wideo"
 }

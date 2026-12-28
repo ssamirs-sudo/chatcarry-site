@@ -201,5 +201,7 @@
  "new": "Save your chats there too, and continue any chat in them.",
  "intT": "Interactive parts from ChatGPT",
  "int": "The quadratic formula card still works in your library, sliders and graph included. Other parts are kept as a picture if they are on the page when you save.",
- "a3x": "Pictures that Perplexity finds on the web aren't saved, and for files uploaded to Google AI Studio only the name is."
+ "a3x": "Pictures that Perplexity finds on the web aren't saved, and for files uploaded to Google AI Studio only the name is.",
+ "guide": "Guide",
+ "guideL": "Watch the video guide"
 }

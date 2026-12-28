@@ -1,7 +1,7 @@
 // Writes the pages at the root of this repository from src/. Run: node build.mjs
 import fs from 'node:fs';
 const read = (p) => fs.readFileSync(new URL(p, import.meta.url), 'utf8');
-const { siteUrl, storeUrl, version, developer, github, goodbyeForm: form } = JSON.parse(read('site.config.json'));
+const { siteUrl, storeUrl, videoUrl, version, developer, github, goodbyeForm: form } = JSON.parse(read('site.config.json'));
 const preview = process.argv.includes('--preview'); // Links name index.html, for hosts that don't open folders.
 const out = process.argv.find((a) => a.startsWith('--out='))?.slice(6) || new URL('.', import.meta.url).pathname;
 const LANGS = [['de', 'Deutsch'], ['en', 'English'], ['es', 'Español'], ['fr', 'Français'], ['it', 'Italiano'], ['ja', '日本語'], ['ko', '한국어'], ['nl', 'Nederlands'], ['pl', 'Polski'], ['pt', 'Português', 'pt-BR'], ['ru', 'Русский'], ['tr', 'Türkçe'], ['uk', 'Українська'], ['zh', '中文', 'zh-CN'], ['hi', 'हिन्दी'], ['id', 'Bahasa Indonesia']];
@@ -14,7 +14,7 @@ const I = {
   down: ico('<path d="m5 9 7 7 7-7"/>'), theme: ico('<circle cx="12" cy="12" r="8.5"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17Z" fill="currentColor"/>'),
   save: ico('<path d="M12 4v10m-4-4 4 4 4-4M4 15v3.500A1.500 1.500 0 0 0 5.500 20h13a1.500 1.500 0 0 0 1.500-1.500V15"/>'),
   find: ico('<circle cx="10.500" cy="10.500" r="6.500"/><path d="m20 20-4.800-4.800"/>'), go: ico('<path d="M4 12h16m-6-6 6 6-6 6"/>'), brief: ico('<path d="M7 3.500h7l4 4V20a.500.500 0 0 1-.500.500h-10.500A1 1 0 0 1 6 19.500v-15a1 1 0 0 1 1-1ZM9 12h6M9 16h6"/>'), card: ico('<rect x="3.500" y="5.500" width="17" height="13" rx="2"/><circle cx="9" cy="11" r="1.800"/><path d="M6 16c.600-2 5.400-2 6 0M15 10h3M15 14h3"/>'), auto: ico('<path d="M19.500 12a7.500 7.500 0 1 1-2.200-5.300L19.500 9M19.500 4.500V9H15M12 8v4.200l2.600 1.600"/>'), pin: ico('<path d="M9 3.500h6M10 3.500v6L7.500 13h9L14 9.500v-6M12 13v7.500"/>'),
-  grid: ico('<rect x="4" y="4" width="6.500" height="6.500" rx="2"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="2"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="2"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="2"/>'), list: ico('<path d="M8.500 6H20M8.500 12H20M8.500 18h7M4 6h.01M4 12h.01M4 18h.01"/>'), ok: ico('<path d="m5 12.500 4.500 4.500L19 7.500"/>'), more: ico('<circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 2"/>'),
+  play: ico('<circle cx="12" cy="12" r="9"/><path d="m10.200 8.500 5.300 3.500-5.300 3.500Z" fill="currentColor"/>'), grid: ico('<rect x="4" y="4" width="6.500" height="6.500" rx="2"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="2"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="2"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="2"/>'), list: ico('<path d="M8.500 6H20M8.500 12H20M8.500 18h7M4 6h.01M4 12h.01M4 18h.01"/>'), ok: ico('<path d="m5 12.500 4.500 4.500L19 7.500"/>'), more: ico('<circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 2"/>'),
 };
 // Width and height of each picture. theme.webp shows light and dark together, the others have one of each.
 const SIZE = {library: [1800, 1064], memory: [1759, 878], limit: [1760, 1230], long: [1800, 1006], bar: [1240, 840], save: [688, 814], auto: [688, 358], many: [688, 284], pics: [1500, 1020], import: [1000, 776], find: [1500, 886], filters: [720, 540], tags: [1000, 902], rename: [1000, 440], original: [1000, 160], continue: [1000, 1076], much: [952, 150], summarize: [1000, 1120], brief: [1000, 1076], cards: [1240, 680], quote: [1360, 670], export: [440, 590], copy: [440, 144], backup: [470, 156], lang: [1000, 733], short: [1056, 143], check: [1000, 1172], tour: [1000, 1080], project: [1800, 1064], gem: [1000, 615], handoff: [1000, 1028], slip: [984, 1108], profile: [1800, 1064], code: [1800, 1064], versions: [1000, 927], tasks: [1800, 1064], kinds: [1000, 1000], carry: [1000, 1124], join: [1000, 1004], pexport: [1000, 1040], meaning: [1000, 1060], codeadd: [1000, 1236], codezip: [440, 160], remind: [646, 234], decisions: [952, 446], private: [1800, 1064], patterns: [1200, 892], whole: [1000, 1236], recent: [1000, 327], webpage: [1000, 816], theme: [1000, 591], outline: [1800, 1064], colors: [1080, 705], marks: [520, 430], jump: [1000, 790], math: [1080, 526], two: [1500, 886], viz: [952, 886]};
@@ -85,7 +85,7 @@ function page([code, , tag = code]) {
   return `${head({ lang: tag, title: own.title, desc: own.desc, path: dir(code), up, alts, boot })}<a class="skip" href="#main">${t.skip}</a>
 <header><div class="in">
 <a class="brand" href="${link(code, code)}"><img src="${up}images/logo.svg" alt="">ChatCarry</a>
-<nav><a href="#features">${t.features}</a><a href="#start">${t.startT}</a><a href="#about">${t.about}</a><a href="#questions">${t.quest}</a></nav>
+<nav><a href="#features">${t.features}</a><a href="#start">${t.startT}</a><a href="${esc(videoUrl)}" target="_blank" rel="noopener">${t.guide}</a><a href="#about">${t.about}</a><a href="#questions">${t.quest}</a></nav>
 <div class="lang"><select id="lang" aria-label="${t.lang}">${LANGS.map(([c, n, g = c]) => `<option value="${link(code, c)}" lang="${g}"${c === code ? ' selected' : ''}>${n}</option>`).join('')}</select>${I.down}</div>
 <button class="tog" id="theme" aria-label="${t.theme}" title="${t.theme}">${I.theme}</button>
 ${storeUrl ? `<a class="btn top" href="${esc(storeUrl)}">${t.add}</a>` : ''}
@@ -129,7 +129,7 @@ ${feat('prf', 'profile', true)}
 ${tiles(['export', 'm1T', 'm1'], ['copy', 'xCopy', 'copyD'], ['backup', 'xBack', 'm9'], ['webpage', 'webT', 'webD', 'full'], ['pexport', 'pexT', 'pex'], ['remind', 'remT', 'rem'])}</div></section>
 <section class="band alt" id="settings"><div class="in"><h2>${t.setT}</h2>
 ${tiles(['tour', 'xTour', 'tourD', 'wide'], ['lang', 'm12T', 'm12', 'full'], ['theme', 'm10T', 'm10', 'full'], ['short', 'm11T', 'm11'], ['check', 'xChk', 'chkD'])}</div></section>
-<section class="band" id="start"><div class="in"><h2>${t.startT}</h2><ol class="steps">${[1, 2, 3, 4].map((n) => `<li>${n === 1 && storeUrl ? `<a href="${esc(storeUrl)}">${t.st1}</a>` : t[`st${n}`]}</li>`).join('')}</ol></div></section>
+<section class="band" id="start"><div class="in"><h2>${t.startT}</h2><ol class="steps">${[1, 2, 3, 4].map((n) => `<li>${n === 1 && storeUrl ? `<a href="${esc(storeUrl)}">${t.st1}</a>` : t[`st${n}`]}</li>`).join('')}</ol><p class="watch"><a href="${esc(videoUrl)}" target="_blank" rel="noopener">${I.play}${t.guideL}</a></p></div></section>
 <section class="band pri" id="privacy"><div class="in"><div><h2>${t.priH}</h2><p>${t.pri}</p><a href="${up}privacy.html">${t.priL}</a></div><ul>${['p1', 'p2', 'p3'].map((k) => `<li>${I.ok}${t[k]}</li>`).join('')}</ul></div></section>
 <section class="band" id="about"><div class="in"><div class="wide"><h2>${t.aT}</h2><p>${t.a}</p></div>
 <div class="about"><div class="who"><img src="${up}images/logo.svg" alt=""><h3>${t.devT}</h3><p>${by(t.dev)}</p><p><a href="${esc(github)}">${t.devL.replace('{name}', developer)}</a></p><p class="ver">ChatCarry · ${t.ver} ${version}<br>© 2026 ${developer}</p></div>
@@ -138,7 +138,7 @@ ${tiles(['tour', 'xTour', 'tourD', 'wide'], ['lang', 'm12T', 'm12', 'full'], ['t
 <section class="band alt faq" id="questions"><div class="in"><h2>${t.faqH}</h2><div>${[5, 1, 2, 6, 3, 7, 4].map((n) => `<details${n === 5 ? ' open' : ''}><summary>${t[`q${n}`]}${I.down}</summary><p>${t[`a${n}`]}</p></details>`).join('')}</div></div></section>
 <section class="band end"><div class="in"><img src="${up}images/logo.svg" alt=""><h2>${t.endH}</h2><div class="cta">${cta}</div></div></section>
 </main>
-<footer><div class="in"><nav><a href="#about">${t.about}</a>${storeUrl ? `<a href="${esc(storeUrl)}">Chrome Web Store</a>` : ''}<a href="${up}privacy.html">${t.priL}</a><a href="${issues}">${t.sup}</a></nav><p>© 2026 ${developer}. ${t.foot} ${t.imgs}${live(SINCE.outline) ? '' : ` ${t.design}`}</p></div></footer>
+<footer><div class="in"><nav><a href="#about">${t.about}</a><a href="${esc(videoUrl)}" target="_blank" rel="noopener">${t.guideL}</a>${storeUrl ? `<a href="${esc(storeUrl)}">Chrome Web Store</a>` : ''}<a href="${up}privacy.html">${t.priL}</a><a href="${issues}">${t.sup}</a></nav><p>© 2026 ${developer}. ${t.foot} ${t.imgs}${live(SINCE.outline) ? '' : ` ${t.design}`}</p></div></footer>
 <script>
 ${js}</script>
 </body>

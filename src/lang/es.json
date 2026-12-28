@@ -201,5 +201,7 @@
  "new": "Guarda también tus chats de allí y continúa en ellos cualquier chat.",
  "intT": "Partes interactivas de ChatGPT",
  "int": "La tarjeta de la fórmula cuadrática sigue funcionando en tu biblioteca, con controles y gráfica. Las demás partes se guardan como imagen si están en la página al guardar.",
- "a3x": "Las imágenes que Perplexity encuentra en la web no se guardan, y de los archivos subidos a Google AI Studio solo se guarda el nombre."
+ "a3x": "Las imágenes que Perplexity encuentra en la web no se guardan, y de los archivos subidos a Google AI Studio solo se guarda el nombre.",
+ "guide": "Guía",
+ "guideL": "Ver la guía en vídeo"
 }

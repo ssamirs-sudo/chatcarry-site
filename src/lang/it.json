@@ -201,5 +201,7 @@
  "new": "Salva anche le chat di questi siti e continua lì qualsiasi chat.",
  "intT": "Parti interattive di ChatGPT",
  "int": "La scheda della formula quadratica funziona anche nella tua libreria, con cursori e grafico. Le altre parti restano come immagine se sono nella pagina quando salvi.",
- "a3x": "Le immagini che Perplexity trova sul web non vengono salvate, e dei file caricati in Google AI Studio si salva solo il nome."
+ "a3x": "Le immagini che Perplexity trova sul web non vengono salvate, e dei file caricati in Google AI Studio si salva solo il nome.",
+ "guide": "Guida",
+ "guideL": "Guarda la guida video"
 }

@@ -201,5 +201,7 @@
  "new": "Bewaar ook daar je chats, en ga er met elke chat verder.",
  "intT": "Interactieve delen uit ChatGPT",
  "int": "De kaart met de abc-formule werkt ook in je bibliotheek, met schuifregelaars en grafiek. Andere delen blijven bewaard als afbeelding als ze op de pagina staan wanneer je bewaart.",
- "a3x": "Afbeeldingen die Perplexity op het web vindt, worden niet bewaard, en van bestanden die je naar Google AI Studio uploadt alleen de naam."
+ "a3x": "Afbeeldingen die Perplexity op het web vindt, worden niet bewaard, en van bestanden die je naar Google AI Studio uploadt alleen de naam.",
+ "guide": "Uitleg",
+ "guideL": "Bekijk de uitlegvideo"
 }

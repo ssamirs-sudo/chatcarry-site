@@ -23,3 +23,5 @@ Live at https://ssamirs-sudo.github.io/chatcarry-site/
 Change `version` in `site.config.json` and build again. Features marked "In the next version" lose that mark when `version` reaches theirs in `SINCE` in `build.mjs`. For a new feature, add its picture, its words in `src/lang` and its version in `SINCE`. If `storeUrl` is empty, every page shows "Coming soon" in place of the button.
 
 © 2026 Saurabh Samir. All rights reserved.
+
+The "Guide" link in the menu goes to `videoUrl` in `site.config.json`.

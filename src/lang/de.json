@@ -201,5 +201,7 @@
  "new": "Speichere auch dort deine Chats, und führe jeden Chat dort weiter.",
  "intT": "Interaktive Teile aus ChatGPT",
  "int": "Die Karte zur quadratischen Formel funktioniert auch in deiner Bibliothek, mit Reglern und Graph. Andere Teile bleiben als Bild erhalten, wenn sie beim Speichern auf der Seite zu sehen sind.",
- "a3x": "Bilder, die Perplexity im Web findet, werden nicht gespeichert, und von Dateien, die du in Google AI Studio hochlädst, nur der Name."
+ "a3x": "Bilder, die Perplexity im Web findet, werden nicht gespeichert, und von Dateien, die du in Google AI Studio hochlädst, nur der Name.",
+ "guide": "Anleitung",
+ "guideL": "Video-Anleitung ansehen"
 }
