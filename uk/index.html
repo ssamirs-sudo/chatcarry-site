@@ -250,15 +250,17 @@ You have used about 60% of the budget.</code></div><h3>Короткий файл
       box.animate([{ transform: 'translate(-34%,-46%) scale(.82)', opacity: 0 }, { opacity: 1, offset: 0.45 }, { transform: 'none', opacity: 1 }], t);
       arrow.animate([{ transform: 'translate(-26px,-10px) scale(.9)' }, { transform: 'translate(8px,6px) scale(1.06)', offset: 0.55 }, { transform: 'none' }], t);
     };
-    // Shows one AI after another until the visitor points at the demo or picks one. Runs once through the list.
-    let left = calm.matches ? 0 : pick.querySelectorAll('button').length; let timer;
-    const stop = () => { left = 0; clearInterval(timer); name.setAttribute('aria-live', 'polite'); };
-    timer = setInterval(() => {
-      if (left-- <= 0) return stop();
-      const on = pick.querySelector('[aria-pressed=true]'); carry(on.nextElementSibling || pick.querySelector('button'));
-    }, 3200);
-    pick.closest('.demo').addEventListener('pointerenter', stop); pick.addEventListener('focusin', stop);
-    pick.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { stop(); carry(b); } });
+    // Shows one AI after another until the visitor picks one. Waits while the pointer or the keyboard focus is on the buttons.
+    let timer;
+    const next = () => {
+      if (document.hidden || pick.matches(':hover') || pick.querySelector(':focus-visible')) return;
+      carry(pick.querySelector('[aria-pressed=true]').nextElementSibling || pick.querySelector('button'));
+    };
+    if (!calm.matches) timer = setInterval(next, 3200);
+    pick.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      clearInterval(timer); name.setAttribute('aria-live', 'polite'); carry(b);
+    });
   }
 }
 </script>
